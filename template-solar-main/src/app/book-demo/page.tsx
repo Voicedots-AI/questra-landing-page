@@ -3,7 +3,7 @@ import styles from "@/components/marketing/ContentPages.module.css"
 import { marketingMetadata, pageStructuredData } from "../marketing-metadata"
 const title = "Book a 30-Minute Live Demo | Questra"
 const description =
-  "Explore Questra’s examination workflow in a focused 30-minute walkthrough for your institution. Prepare an enquiry and send it through your email app."
+  "Explore Questra’s examination workflow in a focused 30-minute walkthrough for your institution. Send your demo enquiry directly to our team."
 export const metadata = marketingMetadata("/book-demo", title, description)
 export default function BookDemo() {
   return (

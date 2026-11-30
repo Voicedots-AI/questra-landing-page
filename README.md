@@ -93,7 +93,7 @@ Paths below are relative to `template-solar-main/`:
 | Site name, canonical URL, description, and contact email | `src/app/siteConfig.ts` |
 | Homepage section order | `src/app/page.tsx` |
 | Marketing content | `src/components/marketing/HomeSections.tsx` |
-| Enquiry fields and email draft | `src/components/marketing/DemoContact.tsx` |
+| Enquiry fields and submission | `src/components/marketing/DemoContact.tsx` |
 | Marketing styles | `src/components/marketing/Marketing.module.css` |
 | Navigation styles | `src/components/marketing/Navigation.module.css` |
 | Dashboard sample data | `src/components/ui/dashboard/demo-data.ts` |
@@ -114,7 +114,16 @@ Set `siteConfig.url` to the intended public domain before deploying so generated
 
 ## Project notes
 
-- **Demo enquiries:** The form prepares a `mailto:` draft addressed to the configured contact email. Visitors must open and send the draft from their email application. The website does not automatically send or store enquiries.
+- **Demo enquiries:** The public `/book-demo` form uses Web3Forms directly from the browser with JSON POST. Contact and homepage enquiry links lead to this form. Dashboard demonstration forms remain local illustrative workflows.
+
+### Enquiry delivery
+
+Configuration lives in `template-solar-main/src/app/enquiry-config.ts`: a public access key, endpoint, Questra subject and the intended recipient **mohasina@voicedots.io**. The actual recipient is controlled by the key's Web3Forms account configuration. No SMTP credentials, custom backend or environment variables are needed. Existing direct-email and telephone links are independent and unchanged.
+
+The form includes all visitor fields, visitor email as `replyto`, and the supported `botcheck` honeypot. It disables fields and the submit button during a request, times out after 20 seconds, and only displays success for an HTTP success with JSON `success: true`. Errors preserve inputs for retry. Provider acceptance does not independently confirm inbox receipt.
+
+Run `node scripts/test-web3forms.cjs` from the application directory for mocked validation, payload and response checks. Production build: `npm run build`. Any live test must be explicitly labelled `TEST ONLY — no follow-up required`; check provider acceptance separately from mailbox delivery. No account data or DNS changes are required.
+
 - **Product preview:** Dashboard data and product concepts are illustrative. This repository contains the marketing site and frontend preview; production academic services and authentication require separate integration.
 - **Verification:** `plan.md` records implementation scope and earlier checks. Run the commands above against your current checkout before deploying.
 

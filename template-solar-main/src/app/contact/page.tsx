@@ -34,7 +34,7 @@ export default function Page() {
               a suitable time with you.
             </p>
             <Link className={styles.link} href="/book-demo">
-              Prepare a demo enquiry →
+              Send a demo enquiry →
             </Link>
           </article>
           <article className={styles.card}>

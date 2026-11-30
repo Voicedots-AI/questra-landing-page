@@ -5,9 +5,18 @@ import { Features } from "@/components/ui/features-8"
 import { StickyScroll } from "@/components/ui/sticky-scroll-reveal"
 import FeatureBento from "./FeatureBento"
 import WorkflowJourney from "./WorkflowJourney"
-import { ArrowRight } from "lucide-react"
+import {
+  ArrowRight,
+  FileCog,
+  ShieldCheck,
+  FileSearch,
+  Network,
+  GraduationCap,
+  BookOpenCheck,
+} from "lucide-react"
 import { approvalCopy, approvalRoutes, valuePillars } from "./blueprint"
 import styles from "./PhaseZero.module.css"
+import benefitStyles from "./EvalIQBenefits.module.css"
 
 export function Positioning() {
   return (
@@ -245,59 +254,73 @@ export function EvalIQMasterWizard() {
   )
 }
 export function EvalIQBenefits() {
+  const icons = [
+    FileCog,
+    ShieldCheck,
+    FileSearch,
+    Network,
+    GraduationCap,
+    BookOpenCheck,
+  ]
   const benefits = [
     [
       "Reduced Administrative Complexity",
-      "Digitize answer sheet handling, staff allocation, progress monitoring and marks consolidation.",
+      "Digitize handling, allocation and marks consolidation.",
     ],
     [
       "Improved Evaluation Consistency",
-      "Support faculty assessment through common rubrics, quality checks and review workflows.",
+      "Common rubrics, quality checks and review workflows.",
     ],
     [
       "Greater Academic Transparency",
-      "Maintain traceable evaluation decisions, marks revisions, approvals and moderation records.",
+      "Traceable marks, revisions and approvals.",
     ],
     [
       "Faster Operational Coordination",
-      "Give examination teams a centralized view of pending activities and processing exceptions.",
+      "One view of pending work and exceptions.",
     ],
     [
       "Stronger Outcome-Based Education",
-      "Connect student assessment performance with verified learning outcomes and cognitive competencies.",
+      "Connect assessment with learning outcomes.",
     ],
     [
       "More Time for Academic Development",
-      "Reduce repetitive administrative work so faculty can devote more attention to teaching, mentoring, research and student improvement.",
+      "Focus on teaching, mentoring and student progress.",
     ],
   ]
   return (
     <section
       id="evaliq-benefits"
-      className={styles.section}
+      className={`${styles.section} ${benefitStyles.section}`}
       aria-labelledby="evaliq-benefits-heading"
     >
-      <span className={styles.eyebrow}>05 · THE INSTITUTIONAL ADVANTAGE</span>
-      <h2 id="evaliq-benefits-heading">
-        Why Controllers of Examinations Should Choose Questra EvalIQ
-      </h2>
-      <p className={styles.intro}>
-        For institutions managing hundreds of subjects, thousands of answer
-        sheets and multiple examination cycles, conventional valuation processes
-        can demand substantial coordination, repeated verification and manual
-        follow-up.
-      </p>
-      <p className={styles.intro}>
-        Questra EvalIQ is designed to bring those activities into a connected,
-        transparent and intelligent academic workflow.
-      </p>
-      <div className={styles.featureGrid}>
-        {benefits.map(([title, description]) => (
-          <article className={styles.feature} key={title}>
-            <h3>{title}</h3>
-            <p>{description}</p>
-          </article>
-        ))}
+      <div className={benefitStyles.copy}>
+        <span className={styles.eyebrow}>05 · THE INSTITUTIONAL ADVANTAGE</span>
+        <h2 id="evaliq-benefits-heading">
+          Why Controllers of Examinations Should Choose Questra EvalIQ
+        </h2>
+        <p>
+          Bring answer sheet handling, faculty allocation and evaluation
+          monitoring into one connected academic workflow.
+        </p>
+        <p>
+          Greater clarity for examination teams. More time for academic
+          development.
+        </p>
+      </div>
+      <div className={benefitStyles.cards}>
+        {benefits.map(([title, description], index) => {
+          const Icon = icons[index]
+          return (
+            <article className={benefitStyles.card} key={title}>
+              <span className={benefitStyles.icon}>
+                <Icon size={34} strokeWidth={1.6} aria-hidden="true" />
+              </span>
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </article>
+          )
+        })}
       </div>
     </section>
   )

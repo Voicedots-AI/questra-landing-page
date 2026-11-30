@@ -1,0 +1,108 @@
+.section {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 80px);
+}
+.copy h2 {
+  max-width: 560px;
+}
+.copy h2::after {
+  content: "";
+  display: block;
+  width: 72px;
+  height: 4px;
+  margin-top: 28px;
+  background: var(--theme-accent, #084db5);
+}
+.copy p {
+  color: var(--theme-muted, #64748b);
+  font-size: 17px;
+  line-height: 1.8;
+  margin-top: 24px;
+}
+.cards {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding-bottom: 42px;
+}
+.cards::before,
+.cards::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 110px;
+  height: 110px;
+  background-image: radial-gradient(circle, #084db54d 2px, transparent 2.5px);
+  background-size: 16px 16px;
+}
+.cards::before {
+  top: -20px;
+  right: -18px;
+}
+.cards::after {
+  bottom: 20px;
+  left: -18px;
+}
+.card {
+  padding: 26px 20px;
+  border: 1px solid var(--theme-border, #dce5f2);
+  border-radius: 16px;
+  background: var(--theme-surface, #fff);
+  box-shadow: 0 7px 20px #10244208;
+  text-align: center;
+}
+.card:nth-child(even) {
+  transform: translateY(42px);
+}
+.icon {
+  width: 76px;
+  height: 76px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background: var(--theme-blue-surface, #eaf4ff);
+  color: var(--theme-accent, #084db5);
+}
+.card:nth-child(even) .icon {
+  color: var(--theme-green, #19a889);
+}
+.card h3 {
+  font-size: 17px;
+  font-weight: 650;
+  line-height: 1.35;
+  margin: 0 0 10px;
+}
+.card p {
+  color: var(--theme-muted, #64748b);
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+@media (max-width: 1000px) {
+  .section {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .copy {
+    max-width: 680px;
+  }
+}
+@media (max-width: 540px) {
+  .cards {
+    grid-template-columns: 1fr;
+    padding-bottom: 0;
+  }
+  .card:nth-child(even) {
+    transform: none;
+  }
+  .cards::before,
+  .cards::after {
+    display: none;
+  }
+}

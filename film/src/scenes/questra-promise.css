@@ -1,0 +1,43 @@
+.qp-records {
+  position: absolute; top: 676px; left: 0; right: 0; display: flex; justify-content: center; gap: 14px;
+}
+.qp-records span {
+  padding: 10px 15px; border: 1px solid #a4daca; border-radius: 8px;
+  background: #e6f9f2; color: #095945; font-size: 18px; font-weight: 650;
+}
+.qp-tamil-paper {
+  position: absolute; left: 1000px; top: 310px; width: 770px; padding: 32px 36px;
+  border: 1px solid #c4dcf2; border-radius: 19px; background: #fff;
+  color: var(--ink); box-shadow: 0 26px 68px #174d8034;
+}
+.qp-tamil-paper > .mono { color: var(--blue); font-size: 15px; font-weight: 700; }
+.qp-tamil-paper [lang="ta"] { font-family: "Nirmala UI", Latha, "Noto Sans Tamil", sans-serif; }
+.qp-tamil-paper h2 { margin: 13px 0 8px; font-size: 39px; }
+.qp-tamil-paper .qp-tamil-meta {
+  display: flex; justify-content: space-between; gap: 15px; padding-bottom: 15px;
+  border-bottom: 1px solid #d3e4f7; color: #405d7b; font-size: 21px;
+}
+.qp-tamil-paper .qp-tamil-question { margin-top: 16px; font-size: 27px; line-height: 1.62; }
+.film .qp-headline {
+  position: absolute; top: 119px; left: 120px; right: 120px; text-align: center;
+  color: var(--ink); font-size: 47px; letter-spacing: -.045em;
+}
+.qp-lockup {
+  position: absolute; left: 700px; top: 224px; width: 520px; height: 168px;
+  display: grid; place-items: center; border: 1px solid #d6e6f6; border-radius: 18px;
+  background: #fcfcfc; box-shadow: 0 16px 48px #174d802b;
+}
+.qp-lockup img { display: block; width: 442px; height: auto; }
+.qp-connectors { position: absolute; inset: 0; width: 100%; height: 100%; }
+.qp-pillars {
+  position: absolute; top: 557px; left: 220px; right: 220px;
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px;
+}
+.qp-pillar {
+  min-height: 234px; padding: 27px 28px; border: 1px solid #c4dcf2; border-radius: 15px;
+  background: #fff; color: var(--ink); box-shadow: 0 18px 40px #174d801b;
+}
+.qp-icon { display: block; width: 55px; height: 55px; padding: 11px; border-radius: 12px; background: #e4f0ff; }
+.qp-pillar:nth-child(2) .qp-icon { background: #dcf6ee; }
+.qp-pillar h2 { margin: 16px 0 8px; font-size: 29px; letter-spacing: -.03em; }
+.qp-pillar p { color: #405d7b; font-size: 22px; line-height: 1.32; }

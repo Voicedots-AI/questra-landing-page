@@ -1,0 +1,30 @@
+{
+  "name": "questra-film",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.tsx",
+    "check": "tsc --noEmit",
+    "render:scene01": "remotion render src/index.tsx Scene01-ExaminationChallenge out/scene-01.mp4",
+    "render:scene02": "remotion render src/index.tsx Scene02-IntroducingQuestra out/scene-02.mp4",
+    "render:scene03": "remotion render src/index.tsx Scene03-MasterWizard out/scene-03.mp4",
+    "render:scene04": "remotion render src/index.tsx Scene04-QuestionIntelligence out/scene-04.mp4",
+    "render:scene05": "remotion render src/index.tsx Scene05-AcademicValidation out/scene-05.mp4",
+    "render:scene06": "remotion render src/index.tsx Scene06-FacultyGovernance out/scene-06.mp4",
+    "render:scene07": "remotion render src/index.tsx Scene07-InstitutionalIntelligence out/scene-07.mp4",
+    "render:scene08": "remotion render src/index.tsx Scene08-QuestraPromise out/scene-08.mp4",
+    "render:scene09": "remotion render src/index.tsx Scene09-Closing out/scene-09.mp4",
+    "render:motion": "remotion render src/index.tsx Questra-FullFilm out/questra-motion-render.mp4",
+    "render:launch": "remotion render src/index.tsx Questra-Launch-70s out/questra-launch-70s-1080p.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.534",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.534"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

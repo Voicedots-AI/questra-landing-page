@@ -1,0 +1,78 @@
+.brand-introduction { background: #081321; }
+.brand-field {
+  background:
+    radial-gradient(ellipse at 50% 46%, #16478280, transparent 56%),
+    radial-gradient(ellipse at 17% 24%, #102c52, transparent 34%),
+    linear-gradient(145deg, #0c1a2c, #07111f 75%);
+}
+.brand-field::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(#a4caff55 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: radial-gradient(ellipse, black 12%, transparent 75%);
+}
+.brand-folio {
+  position: absolute;
+  left: 130px;
+  right: 130px;
+  top: 77px;
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #aac9f135;
+  color: #b4c8e5;
+  font-size: 16px;
+}
+.brand-orbit {
+  position: absolute;
+  left: 690px;
+  top: 234px;
+  width: 540px;
+  height: 540px;
+  border: 1px solid #77adf237;
+  border-radius: 50%;
+  box-shadow: 0 0 0 52px #75adff0b, 0 0 0 110px #75adff08;
+}
+.brand-wires { position: absolute; inset: 0; width: 100%; height: 100%; }
+.brand-lockup { position: absolute; left: 650px; top: 404px; width: 620px; text-align: center; }
+.brand-logo-plate {
+  height: 200px;
+  display: grid;
+  place-items: center;
+  border-radius: 22px;
+  border: 1px solid #fff;
+  background: #fcfcfc;
+  box-shadow: 0 26px 80px #02091190, 0 0 52px #3177d541;
+}
+.brand-logo-plate img { display: block; width: 540px; height: auto; }
+.brand-title { margin-top: 27px; }
+.brand-title p { color: #8ebcfb; font-size: 16px; font-weight: 700; }
+.brand-title h1 { margin-top: 12px; color: #eef5ff; font-size: 35px; font-weight: 600; line-height: 1.16; letter-spacing: -.03em; }
+.brand-node {
+  position: absolute;
+  width: 320px;
+  height: 112px;
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  padding: 19px;
+  border: 1px solid #7aaceb65;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #172e4c, #10223a);
+  box-shadow: 0 16px 35px #04091368;
+}
+.brand-node-index {
+  display: grid;
+  place-items: center;
+  flex: 0 0 42px;
+  height: 42px;
+  border-radius: 9px;
+  background: #244b7a;
+  color: #c3ddff;
+  font-size: 15px;
+}
+.brand-node strong { display: block; font-size: 24px; font-weight: 650; }
+.brand-node p { margin-top: 4px; color: #c0d1e8; font-size: 17px; }
+.brand-wizard { position: absolute; left: 130px; top: 392px; color: #aad2ff; font-size: 16px; }

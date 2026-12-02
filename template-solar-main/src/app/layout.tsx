@@ -4,6 +4,7 @@ import "./globals.css"
 
 import Footer from "@/components/ui/Footer"
 import { NavBar } from "@/components/ui/Navbar"
+import WhatsAppButton from "@/components/ui/WhatsAppButton"
 import { siteConfig } from "./siteConfig"
 
 export const metadata: Metadata = {
@@ -73,6 +74,7 @@ export default function RootLayout({
         <NavBar />
         {children}
         <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   )

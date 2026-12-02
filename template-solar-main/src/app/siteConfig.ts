@@ -5,6 +5,9 @@ export const siteConfig = {
   description:
     "Automate syllabus-aligned question creation, mid-term and semester paper generation, validation and multi-level approvals with Questra. Request a demo.",
   contactEmail: "mohasina@voicedots.ai",
+  whatsappNumber: "919176477222",
+  whatsappMessage:
+    "Hello Questra team, I would like to request a 30-minute live demo for my institution.",
   baseLinks: {
     home: "/",
   },

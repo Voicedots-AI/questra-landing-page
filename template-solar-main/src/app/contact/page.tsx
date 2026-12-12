@@ -14,6 +14,12 @@ export default function Page() {
         <h2 id="contact-heading">Start with your institution’s questions.</h2>
         <div className={styles.grid}>
           <article className={styles.card}>
+            <h3>Our address</h3>
+            <address style={{ whiteSpace: "pre-line", fontStyle: "normal", fontSize: "17px", lineHeight: 1.7 }}>
+              {siteConfig.address}
+            </address>
+          </article>
+          <article className={styles.card}>
             <h3>Email the team</h3>
             <p>
               Share your institution name, your role and the examination

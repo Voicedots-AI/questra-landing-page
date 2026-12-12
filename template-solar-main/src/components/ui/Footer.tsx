@@ -55,6 +55,9 @@ export default function Footer() {
           <Link href={`mailto:${siteConfig.contactEmail}`}>
             {siteConfig.contactEmail}
           </Link>
+          <address style={{ whiteSpace: "pre-line", fontStyle: "normal", fontSize: "16px", lineHeight: 1.7, marginTop: "16px" }}>
+            {siteConfig.address}
+          </address>
         </div>
         {groups.map(([name, links]) => (
           <div className={styles.footerGroup} key={name}>

@@ -2,7 +2,7 @@ import FeatureLanding from "@/components/marketing/FeatureLanding"
 import { phaseTwoFeatures } from "@/components/marketing/phaseTwoContent"
 import { marketingMetadata } from "../marketing-metadata"
 const content = phaseTwoFeatures.faculty
-const title = "Questra Faculty Portal"
+const title = "Questra Faculty / Staff Portal"
 export const metadata = marketingMetadata(
   "/faculty-portal",
   title,

@@ -4,10 +4,9 @@ import { useEffect, useState } from "react"
 import styles from "../marketing/PhaseZero.module.css"
 
 const phrases = [
-  "Examination Intelligence.",
-  "Autonomous Paper Generation.",
-  "Faculty-Guided Evaluation.",
-  "360° Academic Insight.",
+  "From Syllabus to Autonomous Question Papers.",
+  "From Secure Examinations to On-Screen and AI Answer Sheet Evaluations",
+  "From Evaluation Intelligence to Student Excellence.",
 ]
 
 export default function HeroHeadline() {
@@ -51,9 +50,14 @@ export default function HeroHeadline() {
   }, [reducedMotion])
 
   return (
-    <span className={`${styles.heroHighlight} ${styles.typingHeadline}`} aria-hidden="true">
+    <span
+      className={`${styles.heroHighlight} ${styles.typingHeadline}`}
+      aria-hidden="true"
+    >
       {phrases.map((phrase) => (
-        <span className={styles.typingMeasure} key={phrase}>{phrase}</span>
+        <span className={styles.typingMeasure} key={phrase}>
+          {phrase}
+        </span>
       ))}
       <span className={styles.typingText}>
         {reducedMotion ? phrases[0] : text}

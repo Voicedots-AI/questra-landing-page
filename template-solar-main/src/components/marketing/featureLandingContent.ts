@@ -381,17 +381,36 @@ export const solutionsContent: FeatureLandingContent = {
   sectionTitle: "Who Questra serves",
   sectionIntro: "",
   cards: [
-    ["Universities", ""],
-    ["Autonomous Colleges", ""],
-    ["Examination Cells", ""],
-    ["Faculty & HoDs", ""],
+    [
+      "Universities",
+      "Connect institutional examination governance, results and academic performance across programmes and departments.",
+    ],
+    [
+      "Autonomous Colleges",
+      "Configure institutional blueprints, approvals, evaluation rules, grading and outcome attainment.",
+    ],
+    [
+      "Examination Cells",
+      "Coordinate secure paper release, answer scripts, evaluator allocation, session targets and authorized results.",
+    ],
+    [
+      "Faculty & HoDs",
+      "Create and review questions, evaluate assigned scripts and monitor departmental academic performance.",
+    ],
+  ],
+  related: [
+    ["Autonomous Question Papers", "/autonomous-question-papers"],
+    ["Examination Security", "/examination-security"],
+    ["EvalIQ", "/evaliq"],
+    ["Academic Intelligence", "/academic-intelligence"],
+    ["Portals & Integrations", "/portals-integrations"],
   ],
 }
 export const aboutContent: FeatureLandingContent = {
   eyebrow: "About Questra",
   title: "The intelligence behind every question.",
   description:
-    "Questra is an institution-wide examination intelligence platform that unifies syllabus ingestion, question bank management, AI-assisted question generation, blueprinting, multi-stage requests and approvals, automated validation, paper assembly and secure release in one governed workflow.",
+    "Questra connects academic master data, syllabus intelligence, autonomous question paper generation, confidential examination workflows, digital answer scripts, on-screen evaluation, AI-assisted answer sheet evaluations and student performance intelligence within one integrated ecosystem.",
   sectionEyebrow: "A connected approach to examinations",
   sectionTitle: "Help academic teams work with clarity and control.",
   sectionIntro:

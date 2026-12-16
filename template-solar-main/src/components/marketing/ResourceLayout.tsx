@@ -8,10 +8,12 @@ export default function ResourceLayout({
   title,
   description,
   children,
+  eyebrow = "Questra resources",
 }: {
   path: string
   title: string
   description: string
+  eyebrow?: string
   children: React.ReactNode
 }) {
   return (
@@ -24,11 +26,7 @@ export default function ResourceLayout({
           ).replace(/</g, "\\u003c"),
         }}
       />
-      <PageIntro
-        eyebrow="Questra resources"
-        title={title}
-        description={description}
-      />
+      <PageIntro eyebrow={eyebrow} title={title} description={description} />
       {children}
       <section className={styles.section}>
         <Link className={styles.link} href="/how-it-works">

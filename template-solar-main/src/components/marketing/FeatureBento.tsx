@@ -18,63 +18,53 @@ import styles from "./FeatureBento.module.css"
 const cards = [
   [
     2,
-    "EvalIQ Digitization",
-    "Upload scanned scripts in bulk, identify them by QR or barcode, and flag missing, duplicate or unreadable pages.",
-  ],
-  [
-    4,
-    "EvalIQ Handwriting Recognition",
-    "Recognize handwriting, equations and question structure. Faculty verify uncertain extracts, with multilingual recognition where supported.",
-  ],
-  [
-    2,
-    "EvalIQ Answer Evaluation",
-    "Suggest rubric-based marks and partial credit against approved model answers. Faculty verify or override each suggestion.",
-  ],
-  [
-    11,
-    "EvalIQ Faculty Workspace",
-    "Review scripts beside approved rubrics, annotate answers, enter marks and submit evaluations for moderation.",
-  ],
-  [
-    8,
-    "EvalIQ Evaluation Quality",
-    "Flag valuation differences, overlooked answers and low-confidence suggestions for faculty review.",
-  ],
-  [
-    5,
-    "EvalIQ Moderation",
-    "Configure single, double or triple valuation with independent examiners, escalation thresholds and COE authorization.",
-  ],
-  [
-    7,
-    "EvalIQ Result Processing",
-    "Consolidate verified marks, apply institutional grading rules and control when approved results are published.",
+    "QuestionIQ",
+    "Autonomous AI Question Intelligence. Create, import, refine and review manual and AI-generated questions with syllabus context, academic mapping and quality checks.",
   ],
   [
     1,
-    "EvalIQ Outcome Attainment",
-    "Connect question-wise marks to CO/PO attainment and report outcomes by student, subject or department.",
+    "SyllabusIQ",
+    "Curriculum & Syllabus Coverage Intelligence. Structure syllabus versions, units and topics; identify coverage gaps and question-bank readiness.",
   ],
   [
     9,
-    "EvalIQ Bloom’s Analytics",
-    "Analyze evaluated answers across the six Bloom’s levels to identify cognitive learning gaps.",
+    "BloomIQ",
+    "Cognitive Learning & Bloom’s Intelligence. Classify questions and analyze evaluated answers across all six Bloom’s levels to identify cognitive learning gaps.",
+  ],
+  [
+    1,
+    "OutcomeIQ",
+    "Outcome-Based Education Intelligence. Connect question-wise marks to CO/PO attainment and report outcomes by student, subject or department.",
+  ],
+  [
+    4,
+    "PaperIQ",
+    "Autonomous Bulk Question Paper Generation. Generate papers across subjects using approved questions and blueprints, with alternative sets, marking schemes and academic validation.",
+  ],
+  [
+    10,
+    "SecureIQ",
+    "Confidential Examination Security Intelligence. Connect confidential paper preparation, encrypted storage, role-based permissions, audit history and controlled approval and release.",
+  ],
+  [
+    2,
+    "ScriptIQ",
+    "Digital Answer Script Management. Upload scanned scripts in bulk, identify them by QR or barcode, and flag missing, duplicate or unreadable pages.",
+  ],
+  [
+    11,
+    "EvalIQ",
+    "On-Screen & AI Answer Sheet Evaluations. Recognize handwriting, equations and question structure, with multilingual recognition where supported. Review scripts beside approved rubrics, annotate answers, enter marks and submit evaluations for moderation. AI suggests rubric-based marks and partial credit against approved model answers; faculty verify uncertain extracts and verify or override each suggestion.",
+  ],
+  [
+    5,
+    "ModerationIQ",
+    "Evaluation Quality & Marks Moderation. Flag valuation differences, overlooked answers and low-confidence suggestions for faculty review. Configure single, double or triple valuation with independent examiners, escalation thresholds and COE authorization.",
   ],
   [
     0,
-    "EvalIQ Student Competency",
-    "Build student competency profiles from verified results, highlighting topic strengths, gaps and progress.",
-  ],
-  [
-    6,
-    "EvalIQ Assessment Improvement",
-    "Use observed difficulty and response patterns to identify questions and blueprints for faculty review.",
-  ],
-  [
-    9,
-    "EvalIQ Learning Support",
-    "Use approved results to recommend targeted practice and track faculty or mentor interventions.",
+    "AcademicIQ",
+    "360° Student & Institutional Academic Intelligence. Consolidate verified marks, apply institutional grading rules and control when approved results are published. Build student competency profiles from verified results, highlighting topic strengths, gaps and progress. Use observed difficulty and response patterns to identify questions and blueprints for faculty review. Use approved results to recommend targeted practice and track faculty or mentor interventions.",
   ],
 ] as const
 
@@ -207,10 +197,11 @@ export default function FeatureBento() {
   return (
     <div className={styles.grid}>
       {cards.map(([index, title, description], position) => {
-        const importing = position === 0
+        const importing = title === "ScriptIQ"
         const Icon = importing ? Upload : icons[index]
         return (
           <article
+            id={title.toLowerCase()}
             key={title}
             className={`${styles.card} ${[0, 3, 6, 9].includes(position) ? styles.wide : ""}`}
             data-tone={position % 3}

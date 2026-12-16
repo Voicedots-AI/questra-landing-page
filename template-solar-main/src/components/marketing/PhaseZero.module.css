@@ -750,7 +750,7 @@
   max-width: 1200px;
   margin: auto;
   display: grid;
-  grid-template-columns: 1.6fr repeat(4, 1fr);
+  grid-template-columns: 1.6fr repeat(5, minmax(0, 1fr));
   gap: 30px;
 }
 .footer h2 {
@@ -836,7 +836,7 @@
     width: 58%;
   }
 }
-@media (max-width: 1180px) {
+@media (max-width: 1400px) {
   .nav {
     display: none;
   }
@@ -1069,3 +1069,6 @@
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+/* Keep the five capability groups within the existing glossy header. */
+.nav button { max-width: 155px; justify-content: center; line-height: 1.25; text-align: center; }

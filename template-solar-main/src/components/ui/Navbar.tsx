@@ -2,6 +2,7 @@
 import Link from "next/link"
 import { useCallback, useEffect, useRef, useState } from "react"
 import { ChevronDown, Menu, X } from "lucide-react"
+import menuStyles from "./Navbar.module.css"
 import QuestraLogo from "../marketing/QuestraLogo"
 import { AnimatedThemeToggler } from "./animated-theme-toggler"
 import styles from "../marketing/PhaseZero.module.css"
@@ -9,29 +10,51 @@ import legacy from "../marketing/Marketing.module.css"
 
 export const navGroups = [
   {
-    name: "Intelligence",
+    name: "Platform",
     links: [
-      ["Syllabus Coverage", "/syllabus-intelligence"],
-      ["Bloom’s & CO/PO Mapping", "/academic-analytics#outcome-mapping"],
-      ["Quality Validation", "/quality-validation"],
-      ["Reports", "/academic-analytics#reports"],
+      [
+        "Autonomous Question Papers",
+        "/autonomous-question-papers",
+        "From syllabus intelligence to approved question papers.",
+      ],
+      [
+        "Examination Security",
+        "/examination-security",
+        "Governance, protection and secure examination release.",
+      ],
+      [
+        "EvalIQ",
+        "/evaliq",
+        "Digital scripts, evaluation and faculty moderation.",
+      ],
+      [
+        "Academic Intelligence",
+        "/academic-intelligence",
+        "Learning outcomes, attainment and institutional insights.",
+      ],
+      [
+        "Portals & Integrations",
+        "/portals-integrations",
+        "Connected workspaces for every institutional role.",
+      ],
     ],
   },
   {
     name: "Resources",
     links: [
-      ["How It Works", "/how-it-works"],
-      ["Product Screens", "/product-screens"],
-      ["FAQs", "/faq"],
-      ["Security & Privacy", "/security-governance"],
+      ["Product Screens", "/product-screens", "Explore the Questra interface."],
+      ["FAQs", "/faq", "Answers to common questions."],
     ],
   },
   {
     name: "Company",
     links: [
-      ["About", "/about"],
-      ["Contact", "/contact"],
-      ["Request Demo", "/book-demo"],
+      [
+        "About Questra",
+        "/about",
+        "Meet the examination intelligence platform.",
+      ],
+      ["Contact", "/contact", "Get in touch with our team."],
     ],
   },
 ] as const
@@ -58,7 +81,7 @@ export function NavBar() {
           ?.focus()
       close()
     }
-    const breakpoint = window.matchMedia("(min-width: 1181px)")
+    const breakpoint = window.matchMedia("(min-width: 1101px)")
     document.addEventListener("pointerdown", pointer)
     document.addEventListener("keydown", escape)
     breakpoint.addEventListener("change", close)
@@ -69,9 +92,12 @@ export function NavBar() {
     }
   }, [active, mobile, close])
   function groupMenu(group: (typeof navGroups)[number]) {
-    const id = group.name.toLowerCase()
+    const id = group.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")
     return (
-      <div className={styles.navItem} key={id}>
+      <div
+        className={`${styles.navItem} ${group.name === "Platform" ? menuStyles.platformItem : ""}`}
+        key={id}
+      >
         <button
           type="button"
           data-menu={group.name}
@@ -94,12 +120,35 @@ export function NavBar() {
           <ChevronDown size={12} />
         </button>
         {active === group.name && (
-          <div id={`${id}-menu`} className={styles.dropdown}>
-            {group.links.map(([label, href]) => (
-              <Link key={label} href={href} onClick={close}>
-                {label}
-              </Link>
-            ))}
+          <div
+            id={`${id}-menu`}
+            className={`${styles.dropdown} ${menuStyles.panel} ${group.name === "Platform" ? menuStyles.platformPanel : ""}`}
+          >
+            {group.name === "Platform" && (
+              <div className={menuStyles.intro}>
+                <span>THE QUESTRA PLATFORM</span>
+                <h2>
+                  One Questra.
+                  <br />
+                  Complete Examination Intelligence.
+                </h2>
+                <p>
+                  Explore the connected examination lifecycle, from question
+                  papers to academic insights.
+                </p>
+                <Link href="/how-it-works" onClick={close}>
+                  See how it works →
+                </Link>
+              </div>
+            )}
+            <div className={menuStyles.linkGrid}>
+              {group.links.map(([label, href, description]) => (
+                <Link key={label} href={href} onClick={close}>
+                  <strong>{label}</strong>
+                  <span>{description}</span>
+                </Link>
+              ))}
+            </div>
           </div>
         )}
       </div>
@@ -110,9 +159,16 @@ export function NavBar() {
       <a className={legacy.skipLink} href="#main-content">
         Skip to content
       </a>
+      {(mobile || active) && (
+        <div
+          className={menuStyles.backdrop}
+          aria-hidden="true"
+          onClick={close}
+        />
+      )}
       <header
         ref={root}
-        className={styles.header}
+        className={`${styles.header} ${menuStyles.header}`}
         onBlur={(event) => {
           if (!event.currentTarget.contains(event.relatedTarget)) close()
         }}
@@ -122,12 +178,9 @@ export function NavBar() {
             <QuestraLogo width={165} />
           </Link>
           <nav className={styles.nav} aria-label="Main navigation">
-            <Link href="/" onClick={close}>
-              Home
-            </Link>
-            {navGroups.slice(0, 1).map(groupMenu)}
-            <Link href="/solutions" onClick={close}>
-              Solutions
+            {groupMenu(navGroups[0])}
+            <Link href="/how-it-works" onClick={close}>
+              How It Works
             </Link>
             {navGroups.slice(1).map(groupMenu)}
           </nav>
@@ -138,7 +191,7 @@ export function NavBar() {
               onClick={close}
               className={`${styles.primaryButton} ${styles.navCta}`}
             >
-              Request a 30-Minute Live Demo
+              Request Demo
             </Link>
           </div>
           <button
@@ -162,29 +215,16 @@ export function NavBar() {
             aria-label="Mobile navigation"
             className={styles.mobileNav}
           >
-            <Link href="/" onClick={close}>
-              Home
+            <Link href="/how-it-works" onClick={close}>
+              How It Works
             </Link>
-            {navGroups.map((group, index) => (
+            {navGroups.map((group) => (
               <div key={group.name}>
-                {index === 1 && (
-                  <Link
-                    href="/solutions"
-                    onClick={close}
-                    style={{
-                      display: "block",
-                      padding: "15px 0",
-                      fontSize: 14,
-                    }}
-                  >
-                    Solutions
-                  </Link>
-                )}
                 <div className={styles.mobileGroup}>
                   <button
                     type="button"
                     aria-expanded={active === group.name}
-                    aria-controls={`mobile-${group.name}`}
+                    aria-controls={`mobile-${group.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
                     onClick={() =>
                       setActive(active === group.name ? null : group.name)
                     }
@@ -193,7 +233,9 @@ export function NavBar() {
                     <ChevronDown size={15} />
                   </button>
                   {active === group.name && (
-                    <div id={`mobile-${group.name}`}>
+                    <div
+                      id={`mobile-${group.name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+                    >
                       {group.links.map(([label, href]) => (
                         <Link key={label} href={href} onClick={close}>
                           {label}

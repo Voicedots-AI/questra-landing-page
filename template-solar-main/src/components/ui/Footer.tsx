@@ -4,39 +4,49 @@ import styles from "../marketing/PhaseZero.module.css"
 import { siteConfig } from "@/app/siteConfig"
 const groups = [
   [
-    "Platform",
+    "Question Papers",
     [
-      ["Academic Setup", "/academic-setup"],
-      ["Question Bank", "/question-bank"],
-      ["AI Question Studio", "/ai-question-studio"],
-      ["Paper Generation", "/bulk-paper-generation"],
-      ["Approval Engine", "/approval-automation"],
+      ["All Paper Capabilities", "/autonomous-question-papers"],
+      ["QuestionIQ", "/question-bank"],
+      ["SyllabusIQ", "/syllabus-intelligence"],
+      ["PaperIQ", "/bulk-paper-generation"],
+    ],
+  ],
+  [
+    "Examination Security",
+    [
+      ["SecureIQ", "/examination-security"],
+      ["Approval Workflows", "/approval-automation"],
+      ["Security & Governance", "/security-governance"],
+    ],
+  ],
+  [
+    "EvalIQ",
+    [
+      ["Evaluation Capabilities", "/evaliq"],
+      ["ScriptIQ", "/evaliq#module-23"],
+      ["On-Screen Evaluation", "/evaliq#module-27"],
+      ["ModerationIQ", "/evaliq#module-32"],
+    ],
+  ],
+  [
+    "Academic Intelligence",
+    [
+      ["AcademicIQ", "/academic-intelligence"],
+      ["OutcomeIQ", "/academic-intelligence#module-36"],
+      ["BloomIQ", "/academic-intelligence#module-37"],
+      ["Results", "/academic-intelligence#module-39"],
+    ],
+  ],
+  [
+    "Portals & Resources",
+    [
+      ["All 7 Portals", "/portals-integrations"],
       ["Faculty Portal", "/faculty-portal"],
-    ],
-  ],
-  [
-    "Intelligence",
-    [
-      ["Syllabus Coverage", "/syllabus-intelligence"],
-      ["Bloom’s & CO/PO Mapping", "/academic-analytics#outcome-mapping"],
-      ["Quality Validation", "/quality-validation"],
-      ["Reports", "/academic-analytics#reports"],
-    ],
-  ],
-  [
-    "Resources",
-    [
       ["How It Works", "/how-it-works"],
       ["Product Screens", "/product-screens"],
       ["FAQs", "/faq"],
-      ["Security & Privacy", "/security-governance"],
-    ],
-  ],
-  [
-    "Company",
-    [
       ["About Questra", "/about"],
-      ["Solutions", "/solutions"],
       ["Contact", "/contact"],
       ["Request Demo", "/book-demo"],
     ],
@@ -55,7 +65,15 @@ export default function Footer() {
           <Link href={`mailto:${siteConfig.contactEmail}`}>
             {siteConfig.contactEmail}
           </Link>
-          <address style={{ whiteSpace: "pre-line", fontStyle: "normal", fontSize: "16px", lineHeight: 1.7, marginTop: "16px" }}>
+          <address
+            style={{
+              whiteSpace: "pre-line",
+              fontStyle: "normal",
+              fontSize: "16px",
+              lineHeight: 1.7,
+              marginTop: "16px",
+            }}
+          >
             {siteConfig.address}
           </address>
         </div>

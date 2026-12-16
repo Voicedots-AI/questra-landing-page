@@ -130,3 +130,20 @@ Run `node scripts/test-web3forms.cjs` from the application directory for mocked 
 ## Attribution
 
 The project is based on Tremor's Solar template. Its included MIT license and copyright notice are preserved in [template-solar-main/LICENSE.md](template-solar-main/LICENSE.md).
+
+
+## Complete examination feature master
+
+The December 2026 Questra feature master is represented by 50 numbered modules, 479 feature lines, 10 signature product names and seven role-based portal descriptions. Content is centralized in `template-solar-main/src/components/marketing/feature-master.json`; capability groupings and existing-page mappings are in `feature-master.ts`, and portal links are in `portals.ts`.
+
+| Capability page | Modules |
+| --- | --- |
+| `/autonomous-question-papers` | 1–14 |
+| `/examination-security` | 15–21 |
+| `/evaliq` | 22–33 |
+| `/academic-intelligence` | 34–40 |
+| `/portals-integrations` | 41–50 |
+
+The seven portal pages cover Institution Admin, Controller of Examinations, HOD, Faculty / Staff, Evaluator & External Examiner, Student and Management. The existing `/faculty-portal` route is retained; six additional pages use `/portals/...`. These are public marketing descriptions, with the full documented feature lists, rather than authenticated portal applications. Release wording follows the product owner's confirmation that the features are live; human review of AI marks remains explicit.
+
+From `template-solar-main`, run `node scripts/test-feature-master.cjs` for content and routing checks. After `npm run build`, run `node scripts/test-feature-master.cjs --built` to verify every documented feature line appears in the generated capability and portal pages. `node scripts/test-web3forms.cjs` verifies the enquiry flow using mocked requests.

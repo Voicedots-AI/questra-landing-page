@@ -5,6 +5,7 @@
   margin: 42px 0 28px;
 }
 .card {
+  scroll-margin-top: 150px;
   --ink: var(--theme-accent, #084db5);
   --paper: var(--theme-surface, #fff);
   --wash: var(--theme-blue-surface, #edf4ff);

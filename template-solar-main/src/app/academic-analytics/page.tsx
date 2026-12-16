@@ -2,9 +2,8 @@ import FeatureLanding from "@/components/marketing/FeatureLanding"
 import { featureLandingContent } from "@/components/marketing/featureLandingContent"
 import { marketingMetadata } from "../marketing-metadata"
 
-const title = "Bloom’s & CO/PO Mapping | Questra"
-const description =
-  "Map CO/PO and Bloom’s taxonomy; track planned vs available questions and paper coverage."
+const title = "BloomIQ, OutcomeIQ & AcademicIQ | Questra"
+const description = "Connect BloomIQ cognitive learning, OutcomeIQ CO/PO attainment and AcademicIQ student performance, evaluator productivity, question effectiveness and results."
 
 export const metadata = marketingMetadata(
   "/academic-analytics",

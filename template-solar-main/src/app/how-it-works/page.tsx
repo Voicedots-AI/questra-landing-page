@@ -8,7 +8,7 @@ import styles from "@/components/marketing/ContentPages.module.css"
 import { marketingMetadata, pageStructuredData } from "../marketing-metadata"
 const title = "How It Works | Questra"
 const description =
-  "Set up your institution in 11 guided steps, then connect syllabus mapping, question creation, paper validation, and accountable approvals."
+  "Follow the complete examination lifecycle from academic onboarding and secure paper generation to evaluator allocation, on-screen and AI evaluation, results and academic intelligence."
 export const metadata = marketingMetadata("/how-it-works", title, description)
 const setup = [
   [
@@ -67,7 +67,7 @@ export default function HowItWorks() {
       <PageIntro
         eyebrow="How Questra works"
         title="Set up once. Move every examination forward."
-        description="Turn your academic structure into a connected foundation. From the first syllabus upload to the final authorized paper, every step carries the right context forward."
+        description="Turn your academic structure into a connected foundation. From the first syllabus upload to authorized results and academic intelligence, every step carries the right context forward."
       />
       <ExactWorkflow />
       <section

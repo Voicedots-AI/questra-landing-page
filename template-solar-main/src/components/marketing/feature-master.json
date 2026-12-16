@@ -1,0 +1,781 @@
+[
+  {
+    "id": 1,
+    "title": "Intelligent Academic Master Data Management",
+    "features": [
+      "Institution and academic year management",
+      "Degree and programme master",
+      "Semester master",
+      "Staff and faculty master",
+      "Multiple subject allocation to staff",
+      "Bulk Excel import and validation",
+      "Academic master data dashboards",
+      "Batch year master",
+      "Department and section master",
+      "Subject master",
+      "Student master with registration number, photograph and contact details",
+      "Automatic serial number generation",
+      "Duplicate record detection"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Intelligent Academic Onboarding Wizard",
+    "features": [
+      "Guided institutional onboarding covering batch year, degree, department, semester, subjects, syllabus, staff allocation, examination configuration, approval hierarchy, question bank setup, examination blueprint, review and validation"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Curriculum & Syllabus Intelligence",
+    "features": [
+      "Regulation-wise syllabus management",
+      "Subject-wise unit and topic management",
+      "Core, elective, practical and theory-cum-practical subjects",
+      "Programme Outcome (PO) mapping",
+      "Curriculum revision and version management",
+      "Academic year and department-wise curriculum mapping",
+      "Syllabus PDF upload and viewing",
+      "Course Outcome (CO) definition",
+      "Unit-wise and topic-wise syllabus coverage"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Student-Wise Subject Allocation",
+    "features": [
+      "Automatic core subject allocation to students",
+      "Individual student-wise subject mapping",
+      "Student registration number-wise subject verification",
+      "Subject allocation validation",
+      "Additional elective subject selection",
+      "Batch, degree, department and semester-wise allocation",
+      "Bulk student subject allocation",
+      "Examination eligibility mapping"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Intelligent Manual Question Bank",
+    "features": [
+      "Subject, unit and topic-wise question creation",
+      "Multiple question formats",
+      "Images, diagrams, figures and case studies",
+      "Bloom's Taxonomy classification",
+      "Question editing, review and approval",
+      "Question bank utilization history",
+      "Different question mark categories",
+      "Mathematical equations and scientific expressions",
+      "Course Outcome mapping",
+      "Difficulty-level classification",
+      "Question search and filtering"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "AI Question Intelligence Studio",
+    "features": [
+      "Autonomous AI question generation from syllabus",
+      "Bulk AI question generation",
+      "Bloom's Taxonomy-based question generation",
+      "Application-oriented and analytical questions",
+      "AI-generated alternative questions",
+      "Faculty review of AI-generated questions",
+      "AI-assisted question quality verification",
+      "Unit-wise and topic-wise AI question creation",
+      "Marks-based question generation",
+      "Difficulty-based generation",
+      "Scenario and case study-based questions",
+      "Question refinement and regeneration",
+      "Duplicate and semantic similarity detection"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Bulk Question Bank Import",
+    "features": [
+      "Excel-based question bank upload",
+      "Standardized import templates",
+      "CO and Bloom's classification",
+      "Bulk validation and error identification",
+      "PDF-based question extraction",
+      "Subject, unit and topic mapping",
+      "Questions containing images and equations",
+      "Import status and verification dashboards"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Bloom's Taxonomy Intelligence",
+    "features": [
+      "Complete classification across six cognitive levels:",
+      "Remember, Understand, Apply, Analyse, Evaluate and Create",
+      "Examination blueprint alignment",
+      "Identification of underrepresented learning levels",
+      "Bloom's distribution analytics",
+      "Cognitive-level coverage verification"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Outcome-Based Education Intelligence",
+    "features": [
+      "Course Outcome mapping",
+      "Question-wise CO alignment",
+      "Outcome-wise question bank coverage",
+      "Outcome attainment analytics using evaluated marks",
+      "Identification of learning outcome gaps",
+      "Programme Outcome mapping",
+      "CO-PO correlation",
+      "Outcome distribution in question papers",
+      "Academic accreditation-supporting reports"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Syllabus Coverage Explorer",
+    "features": [
+      "Subject-wise question coverage",
+      "Required questions versus available questions",
+      "Difficulty-level distribution",
+      "Course Outcome distribution",
+      "AI-assisted identification of coverage gaps",
+      "Unit-wise and topic-wise coverage",
+      "Mark category-wise coverage",
+      "Bloom's level distribution",
+      "Question bank readiness indicators"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Examination Templates & Blueprint Intelligence",
+    "features": [
+      "Institution-specific question paper formats",
+      "End-semester examination templates",
+      "Compulsory and optional questions",
+      "Total marks and examination duration",
+      "Bloom's distribution configuration",
+      "Difficulty-level balancing",
+      "Mid-term examination templates",
+      "Section-wise marks configuration",
+      "Internal choice configuration",
+      "Unit-wise weightage",
+      "CO distribution configuration",
+      "Multiple examination patterns"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Autonomous Bulk Question Paper Generation",
+    "features": [
+      "Single-subject question paper generation",
+      "Batch, degree, department and semester-wise generation",
+      "End-semester examination paper generation",
+      "Automatic question selection",
+      "Intelligent question distribution",
+      "Alternative question replacement",
+      "PDF and Word export",
+      "Multiple-subject bulk generation",
+      "Mid-term examination paper generation",
+      "Multiple question paper sets",
+      "Syllabus and blueprint-based generation",
+      "Question repetition checks",
+      "Automatic answer key and marking scheme generation",
+      "Question paper generation status dashboards"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Autonomous Question Paper Quality Assurance",
+    "features": [
+      "Total marks verification",
+      "Syllabus coverage validation",
+      "CO and Bloom's compliance",
+      "Duplicate question detection",
+      "Formatting verification",
+      "AI-assisted quality recommendations",
+      "Question count verification",
+      "Blueprint compliance",
+      "Difficulty-level balancing",
+      "Internal choice validation",
+      "Question clarity and relevance checks",
+      "Final examination paper readiness validation"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Multi-Level Review & Approval Intelligence",
+    "features": [
+      "Configurable one, two or three-level approval hierarchy",
+      "Mid-term question paper approval",
+      "Staff-wise approval responsibilities",
+      "Edit, approve and reject options",
+      "Mandatory rejection reasons",
+      "Approval history and audit trail",
+      "Approval workflow tracking",
+      "Faculty question approval requests",
+      "End-semester question paper approval",
+      "Question and paper preview",
+      "Individual question-level remarks",
+      "Revision and resubmission",
+      "Pending request dashboards"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Autonomous Examination Security Command Center",
+    "features": [
+      "Centralized examination security monitoring",
+      "Authorized user activity monitoring",
+      "Security alerts and exception management",
+      "Confidential examination workflow tracking",
+      "Question paper confidentiality status",
+      "Examination readiness indicators",
+      "Department-wise security monitoring",
+      "Security audit reports"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Encrypted Question Paper Vault",
+    "features": [
+      "Secure question paper storage",
+      "Controlled question paper access",
+      "Authorized preview and download",
+      "Access history and download logs",
+      "Encryption of confidential examination papers",
+      "Question paper version management",
+      "Confidential document watermarking",
+      "Secure archival of examination papers"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Confidential Question Paper Generation",
+    "features": [
+      "Restricted generation environment",
+      "Authorized faculty access",
+      "Restricted editing and downloading",
+      "Complete generation activity audit trail",
+      "Confidential examination paper preparation",
+      "Controlled question paper visibility",
+      "Confidential question paper identification"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Role-Based Access & Permission Intelligence",
+    "features": [
+      "Institution-level access control",
+      "Department-level permissions",
+      "Reviewer and approver permissions",
+      "Evaluator access restrictions",
+      "Controller of Examinations (COE) access",
+      "Faculty-level permissions",
+      "Subject-specific access restrictions",
+      "Time-based access permissions"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "AI Leakage Risk & Anomaly Intelligence",
+    "features": [
+      "Unusual access activity detection",
+      "Unauthorized access attempt alerts",
+      "Confidential document exposure risk indicators",
+      "AI-assisted examination security recommendations",
+      "Suspicious download monitoring",
+      "Abnormal user activity analysis",
+      "Security incident escalation"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Dual Authorization & Secure Approval",
+    "features": [
+      "Two-person authorization for sensitive activities",
+      "Authorized release confirmation",
+      "Digital approval records",
+      "Complete authorization audit history",
+      "Secure final question paper approval",
+      "Approval segregation",
+      "Escalation of pending authorizations"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Time-Locked Examination Paper Release",
+    "features": [
+      "Examination date and time configuration",
+      "Restricted access before authorized release",
+      "Release confirmation and notifications",
+      "Scheduled question paper release",
+      "Controlled examination paper downloading",
+      "Examination-wise distribution history"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Examination & Evaluation Configuration",
+    "features": [
+      "Mid-term and end-semester evaluation setup",
+      "Batch, degree, department and semester selection",
+      "Generated question paper linking",
+      "Question-wise marks mapping",
+      "Evaluation rules and completion deadlines",
+      "Examination schedule mapping",
+      "Subject-wise evaluation configuration",
+      "Maximum marks configuration",
+      "Answer key and marking scheme integration"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Student Answer Script Management",
+    "features": [
+      "Student registration number-wise answer script upload",
+      "Subject-wise bulk answer script upload",
+      "Student and subject automatic mapping where identifiers are available",
+      "Answer script page count verification",
+      "Duplicate script detection",
+      "Incorrectly mapped script correction",
+      "Pending answer script tracking",
+      "Individual answer script upload",
+      "Multiple-page PDF answer scripts",
+      "Core and elective subject verification",
+      "Missing page identification",
+      "Uploaded script preview",
+      "Upload status and verification dashboard"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Digital Answer Script Repository",
+    "features": [
+      "Centralized answer script storage",
+      "Student-wise answer script history",
+      "Secure answer script access",
+      "Anonymous evaluation identifiers",
+      "Authorized retrieval of evaluated answer scripts",
+      "Examination-wise answer script classification",
+      "Subject-wise script search",
+      "Evaluated and unevaluated script segregation",
+      "Answer script archival"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Evaluator Master & Allocation Intelligence",
+    "features": [
+      "Faculty-wise evaluation eligibility",
+      "Internal and external evaluator configuration",
+      "Individual and bulk script allotment",
+      "Maximum evaluation capacity configuration",
+      "Pending script reassignment",
+      "Subject specialization mapping",
+      "Subject-wise answer script allocation",
+      "Evaluator workload balancing",
+      "Evaluator availability management",
+      "Evaluator allocation history"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Date-Wise & Session-Wise Evaluation Scheduling",
+    "features": [
+      "Evaluation date configuration",
+      "Subject-wise session planning",
+      "Session-wise answer script allocation",
+      "Total scripts allotted",
+      "Pending evaluation counts",
+      "Evaluation completion percentage",
+      "Evaluation progress reports",
+      "Morning and afternoon session scheduling",
+      "Evaluator-wise daily targets",
+      "Total scripts available for evaluation",
+      "Total scripts evaluated",
+      "Session-wise target achievement",
+      "Delayed evaluation identification"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Premium On-Screen Evaluation Workspace",
+    "features": [
+      "Date-wise and session-wise allotted script view",
+      "Page thumbnail navigation",
+      "Question paper side-by-side reference",
+      "Question-wise maximum marks display",
+      "Sub-question-wise marks entry",
+      "Digital annotation tools",
+      "Save draft and resume evaluation",
+      "Full-page answer script viewer",
+      "Zoom, rotate and full-screen viewing",
+      "Answer key and marking scheme reference",
+      "Question-wise awarded marks entry",
+      "Page-wise evaluator remarks",
+      "Automatic marks calculation",
+      "Evaluation completion and submission"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Page-Wise Digital Annotation & Remarks",
+    "features": [
+      "Correct answer tick marking",
+      "Underline and highlight",
+      "Text-based evaluator comments",
+      "Step-wise evaluation remarks",
+      "Diagram and calculation corrections",
+      "Annotation editing and removal",
+      "Annotated answer script preview",
+      "Incorrect answer cross marking",
+      "Freehand writing and drawing",
+      "Question-specific annotations",
+      "Partial answer identification",
+      "Page-wise marks annotations",
+      "Evaluator annotation history"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Intelligent Marks Entry & Auto Validation",
+    "features": [
+      "Actual maximum marks against every question",
+      "Sub-question marks validation",
+      "Internal choice validation",
+      "Unvisited answer script page alerts",
+      "Automatic total marks calculation",
+      "Final submission verification",
+      "Awarded marks entry against each question",
+      "Prevention of marks exceeding maximum limits",
+      "Unmarked question identification",
+      "Automatic subtotal calculation",
+      "Mandatory evaluation checks",
+      "Marks locking after authorized submission"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "AI-Powered Answer Sheet Evaluation",
+    "features": [
+      "Handwritten answer recognition",
+      "Answer extraction and question mapping",
+      "Conceptual understanding analysis",
+      "Semantic similarity with approved model answers",
+      "Diagram and equation interpretation where supported",
+      "Question-wise AI suggested marks",
+      "Missing or incomplete answer identification",
+      "AI confidence indicators",
+      "Printed answer text recognition",
+      "AI-assisted descriptive answer evaluation",
+      "Keyword and context-based answer analysis",
+      "Step-wise mathematical answer assessment",
+      "Partial marks recommendations",
+      "AI-generated evaluation remarks",
+      "Alternative valid answer identification",
+      "Low-confidence answer escalation to human evaluators"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Human + AI Evaluation Intelligence",
+    "features": [
+      "AI-suggested marks versus faculty-awarded marks",
+      "Evaluator acceptance or modification of recommendations",
+      "Marks discrepancy identification",
+      "Final faculty authorization",
+      "Complete evaluation decision audit trail",
+      "Side-by-side AI and human evaluation",
+      "AI-generated feedback verification",
+      "Human review of uncertain answers",
+      "AI evaluation accuracy monitoring"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Evaluation Quality & Moderation Intelligence",
+    "features": [
+      "Senior evaluator review",
+      "Second evaluation workflow",
+      "Evaluator consistency analysis",
+      "Subject-wise moderation",
+      "Evaluation discrepancy resolution",
+      "Moderation history and audit reports",
+      "Sample answer script verification",
+      "Marks deviation analysis",
+      "Under-marking and over-marking indicators",
+      "Authorized marks correction",
+      "Final marks approval hierarchy"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Revaluation & Scrutiny Management",
+    "features": [
+      "Student revaluation request management",
+      "Original evaluated script retrieval",
+      "Original marks versus revised marks comparison",
+      "Revised marks approval",
+      "Updated result records",
+      "Scrutiny request workflow",
+      "Independent evaluator allocation",
+      "Revaluation remarks",
+      "Revaluation status tracking"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Evaluator Performance Intelligence",
+    "features": [
+      "Total answer scripts allotted",
+      "Pending answer scripts",
+      "Session-wise target achievement",
+      "Evaluation quality indicators",
+      "AI versus faculty marks deviation",
+      "Evaluator workload analysis",
+      "Total answer scripts completed",
+      "Date-wise evaluation productivity",
+      "Average evaluation duration",
+      "Marks correction frequency",
+      "Moderation performance",
+      "Evaluator performance reports"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Student Performance Intelligence",
+    "features": [
+      "Individual student examination scorecard",
+      "Question-wise marks analysis",
+      "Topic-wise strengths and weaknesses",
+      "Bloom's cognitive-level performance",
+      "AI-generated improvement recommendations",
+      "Academic progress tracking",
+      "Subject-wise performance",
+      "Unit-wise performance",
+      "Course Outcome attainment",
+      "Performance across difficulty levels",
+      "Examination-wise performance comparison"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Course Outcome Attainment Intelligence",
+    "features": [
+      "Question-wise CO-based marks analysis",
+      "Subject-wise CO attainment",
+      "Programme Outcome correlation",
+      "Identification of underachieved learning outcomes",
+      "Outcome attainment reports supporting accreditation documentation",
+      "Student-wise CO attainment",
+      "Department-wise outcome attainment",
+      "Target versus actual attainment",
+      "Academic intervention recommendations"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Bloom's Learning Performance Intelligence",
+    "features": [
+      "Cognitive-level student achievement",
+      "Conceptual learning assessment",
+      "Cognitive competency gap identification",
+      "Academic improvement recommendations",
+      "Higher-order thinking skills analysis",
+      "Application and analytical ability indicators",
+      "Department-wise Bloom's achievement"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Question Effectiveness Intelligence",
+    "features": [
+      "Question-wise average marks",
+      "Expected difficulty versus actual performance",
+      "High-scoring and low-scoring question analysis",
+      "Question ambiguity indicators",
+      "Historical question effectiveness tracking",
+      "Question difficulty effectiveness",
+      "Frequently unanswered questions",
+      "Question discrimination analysis",
+      "Question bank improvement recommendations"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Result Processing & Publication",
+    "features": [
+      "Automatic marks consolidation",
+      "Subject-wise marks compilation",
+      "Grade calculation",
+      "Result approval workflow",
+      "Department-wise result publication",
+      "ERP and academic system integration",
+      "Internal and external examination marks mapping",
+      "Configurable passing criteria",
+      "Result validation",
+      "Student-wise result generation",
+      "Excel and PDF result export"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Institutional Examination Analytics",
+    "features": [
+      "Batch-wise examination performance",
+      "Department-wise performance",
+      "Subject-wise pass percentage",
+      "Examination comparison",
+      "High and low-performing subject identification",
+      "Degree-wise performance",
+      "Semester-wise performance",
+      "Student performance distribution",
+      "Academic performance trends",
+      "Institutional academic improvement insights"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Institution Admin Portal",
+    "features": [
+      "Academic master data",
+      "User permissions",
+      "Examination configuration",
+      "Institution-wide monitoring",
+      "Onboarding",
+      "Question bank coverage",
+      "Approval workflows"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Controller of Examinations Portal",
+    "features": [
+      "Confidential paper generation",
+      "Examination scheduling",
+      "Evaluator allotment",
+      "Final result authorization",
+      "Secure approvals",
+      "Answer script uploads",
+      "Evaluation monitoring"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "HOD Portal",
+    "features": [
+      "Department-wise syllabus coverage",
+      "Question quality",
+      "Evaluation progress",
+      "Faculty allocations",
+      "Approval requests",
+      "Departmental academic performance"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Faculty / Staff Portal",
+    "features": [
+      "Allotted subjects",
+      "Manual question creation",
+      "Assigned approval responsibilities",
+      "On-screen answer script evaluation",
+      "AI question generation",
+      "Examination paper requests",
+      "Evaluation schedules"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Evaluator & External Examiner Portal",
+    "features": [
+      "Assigned scripts",
+      "Digital annotations",
+      "Marks entry",
+      "Performance tracking",
+      "Date and session-wise targets",
+      "AI-assisted evaluation",
+      "Submission"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Student Portal",
+    "features": [
+      "Allotted core and elective subjects",
+      "Examination schedules",
+      "Evaluated answer scripts",
+      "Revaluation requests",
+      "Syllabus",
+      "Authorized results",
+      "Learning outcome analytics"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Management Intelligence Portal",
+    "features": [
+      "Institutional examination readiness",
+      "Evaluation efficiency",
+      "Security status",
+      "Faculty productivity",
+      "Academic performance",
+      "Outcome attainment intelligence"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Reports & Intelligence",
+    "features": [
+      "Question bank coverage reports",
+      "Bloom's Taxonomy reports",
+      "Question paper generation reports",
+      "Examination security reports",
+      "Evaluator allocation reports",
+      "AI evaluation comparison reports",
+      "Student performance reports",
+      "Syllabus coverage reports",
+      "CO-PO mapping reports",
+      "Approval status reports",
+      "Answer script upload reports",
+      "Daily and session-wise evaluation reports",
+      "Moderation and revaluation reports",
+      "Institutional academic performance reports"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Intelligent Communication & Notification System",
+    "features": [
+      "Faculty question creation notifications",
+      "Question paper readiness notifications",
+      "Evaluation session reminders",
+      "Target achievement notifications",
+      "Result publication notifications",
+      "Pending approval reminders",
+      "Evaluation allotment notifications",
+      "Pending answer script alerts",
+      "Evaluation completion notifications",
+      "Email and in-portal communication"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Enterprise Integration, Data Security & Governance",
+    "features": [
+      "Institutional ERP integration",
+      "Excel and API-based data exchange",
+      "Role-based authentication",
+      "Evaluation activity audit logs",
+      "Configurable data retention",
+      "AI model performance monitoring",
+      "Student Information System integration",
+      "Centralized user management",
+      "Confidential examination data protection",
+      "Data backup and recovery",
+      "Institutional data segregation",
+      "Human oversight of AI-generated examination and evaluation decisions"
+    ]
+  }
+]

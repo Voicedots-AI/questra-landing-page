@@ -2,7 +2,7 @@ import FeatureLanding from "@/components/marketing/FeatureLanding"
 import { featureLandingContent } from "@/components/marketing/featureLandingContent"
 import { marketingMetadata } from "../marketing-metadata"
 
-const title = "AI Question Studio for Faculty | Questra"
+const title = "QuestionIQ AI Question Intelligence Studio | Questra"
 const description =
   "Create syllabus-grounded question drafts with controls for marks, type, difficulty, Bloom’s level, and outcomes, with faculty editing and academic review."
 

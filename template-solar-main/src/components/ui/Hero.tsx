@@ -11,17 +11,29 @@ export function Hero() {
         <div className={styles.heroCopy}>
           <span className={styles.eyebrow}>
             <span />
-            THE INTELLIGENT EXAMINATION AUTOMATION PLATFORM
+            THE AUTONOMOUS AI EXAMINATION OPERATING SYSTEM
           </span>
           <h1 id="hero-heading">
-            <span className={styles.srOnly}>The Future of Examination Intelligence.</span>
-            <span aria-hidden="true">The Future of</span>
-            <HeroHeadline />
+            One Questra.
+            <br />
+            <span className={styles.heroHighlight}>
+              Complete Examination Intelligence.
+            </span>
           </h1>
+          <p className={styles.heroSubhead}>
+            <span className={styles.srOnly}>
+              From Syllabus to Autonomous Question Papers. From Secure
+              Examinations to On-Screen and AI Answer Sheet Evaluations. From
+              Evaluation Intelligence to Student Excellence.
+            </span>
+            <HeroHeadline />
+          </p>
           <p className={styles.heroDescription}>
-            Meet <strong>Questra EvalIQ</strong>—from autonomous question paper
-            generation to faculty-guided evaluation and academic insights. One
-            connected examination journey.
+            Questra connects academic master data, syllabus intelligence,
+            autonomous question paper generation, confidential examination
+            workflows, digital answer scripts, on-screen evaluation, AI-assisted
+            answer sheet evaluations and student performance intelligence within
+            one integrated ecosystem.
           </p>
           <div className={styles.heroChecks}>
             <span>

@@ -2,7 +2,7 @@ import FeatureLanding from "@/components/marketing/FeatureLanding"
 import { featureLandingContent } from "@/components/marketing/featureLandingContent"
 import { marketingMetadata } from "../marketing-metadata"
 
-const title = "Academic Question Bank and Practice Content | Questra"
+const title = "QuestionIQ Manual Question Bank & Bulk Import | Questra"
 const description =
   "Manage searchable, syllabus-mapped questions with academic metadata, review history, approval status, answer guidance, and institution-controlled student publication."
 

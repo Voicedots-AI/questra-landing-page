@@ -1,5 +1,17 @@
 export const homeFaqItems = [
   [
+    "Does Questra support on-screen and AI-assisted answer sheet evaluation?",
+    "Yes. EvalIQ connects digital answer scripts, evaluator allocation, date-wise and session-wise schedules, annotations, marks validation and AI suggestions. Faculty review uncertain answers, verify feedback and authorize final marks.",
+  ],
+  [
+    "Which role-based portals are included?",
+    "Questra includes Institution Admin, Controller of Examinations, HOD, Faculty / Staff, Evaluator & External Examiner, Student and Management Intelligence portals, with role-based access to their documented responsibilities.",
+  ],
+  [
+    "Can institutions manage moderation, revaluation and scrutiny?",
+    "Yes. ModerationIQ supports senior review, second evaluation, discrepancy resolution and authorized marks corrections. Revaluation and scrutiny workflows track requests, independent allocation, original and revised marks, approvals and updated results.",
+  ],
+  [
     "Can faculty edit AI-generated questions?",
     "Yes. Authorized faculty can revise question wording, suggested answers, marks, and academic mapping before submitting content for review.",
   ],

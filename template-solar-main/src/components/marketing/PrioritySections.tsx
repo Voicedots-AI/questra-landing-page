@@ -66,7 +66,7 @@ export function ExactWorkflow() {
           evaluation, digital valuation, examination quality governance, outcome
           attainment and student performance intelligence.
         </p>
-        <h3>Six Stages. One Unified Academic Intelligence Platform.</h3>
+        <h3>Ten Stages. One Unified Examination Intelligence Platform.</h3>
         <WorkflowJourney />
       </div>
     </section>
@@ -130,9 +130,14 @@ export function FeatureIndex() {
   return (
     <section id="platform" className={styles.section}>
       <span className={styles.eyebrow}>
-        02 · QUESTRA EVALIQ SIGNATURE CAPABILITIES
+        02 · QUESTRA SIGNATURE INNOVATIONS
       </span>
-      <h2>12 Intelligent Evaluation Innovations</h2>
+      <h2>10 Signature Product Innovations</h2>
+      <p className={styles.intro}>
+        50 feature modules, 10 signature innovations and 7 role-based portals. From question intelligence and secure
+        paper generation to digital scripts, faculty-guided evaluation and
+        academic insight.
+      </p>
       <FeatureBento />
     </section>
   )
@@ -358,7 +363,7 @@ export function QuestraAdvantage() {
         <p className={styles.intro}>
           Conventional examination systems can separate question paper creation,
           answer sheet evaluation, result processing and academic analytics into
-          disconnected workflows. Questra’s vision is to unite these activities
+          disconnected workflows. Questra unites these activities
           within one intelligent academic ecosystem.
         </p>
         <div className={styles.advantageCards}>
@@ -375,8 +380,8 @@ export function QuestraAdvantage() {
 }
 
 export function PriorityClosing({
-  heading = "Your institution has the curriculum. Questra brings the intelligence, governance and automation to transform it into examination-ready question papers.",
-  description = "Discover a more controlled, transparent and efficient way to create, review, validate and approve every paper.",
+  heading = "One Questra. Complete Examination Intelligence.",
+  description = "Discover the complete examination lifecycle, from syllabus and autonomous question papers to secure examinations, on-screen and AI answer sheet evaluations, results and student excellence.",
 }: { heading?: string; description?: ReactNode } = {}) {
   return (
     <section id="demo" className={styles.section}>

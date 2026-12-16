@@ -2,7 +2,7 @@ import FeatureLanding from "@/components/marketing/FeatureLanding"
 import { featureLandingContent } from "@/components/marketing/featureLandingContent"
 import { marketingMetadata } from "../marketing-metadata"
 
-const title = "Bulk Question Paper Generation and Blueprints | Questra"
+const title = "PaperIQ Bulk Question Paper Generation & Blueprints | Questra"
 const description =
   "Configure examination blueprints, assemble multiple mid-term or end-semester papers, validate syllabus coverage and marks, and route approved versions for release."
 

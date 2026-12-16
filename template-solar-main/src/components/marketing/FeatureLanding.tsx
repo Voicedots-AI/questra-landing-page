@@ -4,6 +4,8 @@ import PageIntro from "@/components/marketing/PageIntro"
 import { PriorityClosing } from "@/components/marketing/PrioritySections"
 import { pageStructuredData } from "@/app/marketing-metadata"
 import styles from "./ContentPages.module.css"
+import MasterModules from "./MasterModules"
+import { existingPageModules } from "./feature-master"
 
 export type LandingCard = readonly [title: string, description: string]
 
@@ -42,7 +44,19 @@ export default function FeatureLanding({
         }}
       />
       <PageIntro
-        eyebrow={content.eyebrow}
+        eyebrow={
+          (
+            {
+              "/syllabus-intelligence": "SyllabusIQ",
+              "/question-bank": "QuestionIQ",
+              "/ai-question-studio": "QuestionIQ",
+              "/bulk-paper-generation": "PaperIQ",
+              "/security-governance": "SecureIQ",
+              "/academic-analytics": "BloomIQ / OutcomeIQ / AcademicIQ",
+              "/faculty-portal": "Faculty / Staff Portal",
+            } as Record<string, string>
+          )[path] ?? content.eyebrow
+        }
         title={content.title}
         description={content.description}
       />
@@ -81,6 +95,13 @@ export default function FeatureLanding({
             ))}
           </ol>
         </section>
+      )}
+      {existingPageModules[path] && (
+        <MasterModules
+          ids={existingPageModules[path]}
+          path={path}
+          heading="Complete feature capabilities."
+        />
       )}
       {content.related && (
         <section className={styles.section} aria-labelledby="related-heading">

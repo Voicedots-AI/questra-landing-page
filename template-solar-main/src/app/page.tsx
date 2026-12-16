@@ -34,7 +34,7 @@ export default function Home() {
         description={
           <>
             Move beyond disconnected examination workflows. Discover an
-            integrated future of autonomous question paper generation,
+            integrated ecosystem of autonomous question paper generation,
             intelligent answer evaluation, academic governance, outcome
             attainment and continuous student improvement.
             <br />

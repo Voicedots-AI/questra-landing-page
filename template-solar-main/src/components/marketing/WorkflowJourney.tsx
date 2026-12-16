@@ -1,44 +1,85 @@
 import {
-  BookOpen, BrainCircuit, FileText, WandSparkles,
-  ScanLine, ScanText, PenLine, BadgeCheck, ShieldCheck, Users,
-  ChartNoAxesCombined, GraduationCap,
+  BookOpen,
+  BrainCircuit,
+  FileText,
+  WandSparkles,
+  ScanLine,
+  ScanText,
+  PenLine,
+  BadgeCheck,
+  ShieldCheck,
+  Users,
+  ChartNoAxesCombined,
+  GraduationCap,
+  CalendarDays,
+  LockKeyhole,
+  ClipboardList,
 } from "lucide-react"
 import styles from "./WorkflowJourney.module.css"
 
 const journey = [
   {
-    title: "Academic Intelligence",
-    detail: "A shared foundation of syllabus, outcomes and academic rules.",
+    title: "Academic onboarding",
+    detail: "Connect academic master data, people and institutional rules.",
     icon: BookOpen,
     accent: BrainCircuit,
   },
   {
-    title: "Autonomous Question Paper Generation",
-    detail: "Turn approved questions and blueprints into examination papers.",
+    title: "Syllabus & question bank",
+    detail: "Structure syllabus topics and build reviewed academic questions.",
+    icon: BookOpen,
+    accent: FileText,
+  },
+  {
+    title: "Blueprint",
+    detail:
+      "Define the paper pattern, marks, choices and academic distribution.",
+    icon: ClipboardList,
+    accent: BadgeCheck,
+  },
+  {
+    title: "Bulk paper generation",
+    detail:
+      "Generate examination papers across subjects using approved blueprints.",
     icon: FileText,
     accent: WandSparkles,
   },
   {
-    title: "EvalIQ Digitization",
-    detail: "Bring student scripts into a structured digital workspace.",
+    title: "Secure approval & release",
+    detail:
+      "Review, authorize and release papers through institutional controls.",
+    icon: ShieldCheck,
+    accent: LockKeyhole,
+  },
+  {
+    title: "Answer script digitization",
+    detail: "Upload, identify and verify student answer scripts.",
     icon: ScanLine,
     accent: ScanText,
   },
   {
-    title: "EvalIQ Answer Evaluation",
-    detail: "Support marking with approved answers and faculty-reviewed suggestions.",
+    title: "Evaluator allocation",
+    detail: "Assign eligible evaluators and organize evaluation schedules.",
+    icon: Users,
+    accent: CalendarDays,
+  },
+  {
+    title: "On-screen and AI-assisted evaluation",
+    detail: "Review scripts, annotate answers and verify AI-suggested marks.",
     icon: PenLine,
     accent: BadgeCheck,
   },
   {
-    title: "EvalIQ Moderation",
-    detail: "Review, moderate and authorize marks with academic oversight.",
+    title: "Moderation",
+    detail:
+      "Review discrepancies and authorize marks with human oversight.",
     icon: ShieldCheck,
     accent: Users,
   },
   {
-    title: "Academic Performance Intelligence",
-    detail: "Connect verified results to learning outcomes and student progress.",
+    title: "Results & academic intelligence",
+    detail:
+      "Consolidate approved results and connect performance to learning outcomes.",
     icon: ChartNoAxesCombined,
     accent: GraduationCap,
   },
@@ -47,10 +88,25 @@ const journey = [
 export default function WorkflowJourney() {
   return (
     <div className={styles.journey}>
-      <div className={styles.phase}><span />Pre-exam<span /></div>
-      <svg className={styles.ribbon} viewBox="0 0 1200 616" preserveAspectRatio="none" aria-hidden="true">
-        <path className={styles.track} d="M 200 76 H 1000 C 1240 76 1240 432 1000 432 H 200" />
-        <path className={styles.flow} d="M 200 76 H 1000 C 1240 76 1240 432 1000 432 H 200" />
+      <div className={styles.phase}>
+        <span />
+        Pre-exam
+        <span />
+      </div>
+      <svg
+        className={styles.ribbon}
+        viewBox="0 0 1200 856"
+        preserveAspectRatio="none"
+        aria-hidden="true"
+      >
+        <path
+          className={styles.track}
+          d="M 120 76 H 1080 C 1240 76 1240 552 1080 552 H 120"
+        />
+        <path
+          className={styles.flow}
+          d="M 120 76 H 1080 C 1240 76 1240 552 1080 552 H 120"
+        />
       </svg>
       <ol className={styles.grid}>
         {journey.map(({ title, detail, icon: Icon, accent: Accent }, index) => (
@@ -65,7 +121,9 @@ export default function WorkflowJourney() {
                 </div>
               </div>
               <div className={styles.copy}>
-                <span className={styles.number}>{String(index + 1).padStart(2, "0")}</span>
+                <span className={styles.number}>
+                  {String(index + 1).padStart(2, "0")}
+                </span>
                 <h3>{title}</h3>
                 <p>{detail}</p>
               </div>
@@ -73,7 +131,11 @@ export default function WorkflowJourney() {
           </li>
         ))}
       </ol>
-      <div className={styles.postPhase}><span />Post-exam<span /></div>
+      <div className={styles.postPhase}>
+        <span />
+        Post-exam
+        <span />
+      </div>
     </div>
   )
 }

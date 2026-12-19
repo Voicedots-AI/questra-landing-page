@@ -1,6 +1,6 @@
 import Link from "next/link"
-import { PaperCapabilities } from "./PaperCapabilities"
-import { featureModules, portalPages } from "./feature-master"
+import { CapabilityExplorer } from "./CapabilityExplorer"
+import { capabilityPages, featureModules, portalPages } from "./feature-master"
 import styles from "./ContentPages.module.css"
 import moduleStyles from "./MasterModules.module.css"
 
@@ -18,8 +18,8 @@ export default function MasterModules({
     <section className={styles.section} aria-labelledby="module-heading">
       <span className={styles.eyebrow}>Connected examination intelligence</span>
       <h2 id="module-heading">{heading}</h2>
-      {path === "/autonomous-question-papers" ? (
-        <PaperCapabilities modules={modules} />
+      {capabilityPages.some((page) => page.path === path) ? (
+        <CapabilityExplorer modules={modules} />
       ) : (
         <>
           <nav

@@ -146,3 +146,10 @@
     margin-top: 24px;
   }
 }
+
+.portalLink {
+  margin-top: 16px;
+}
+.accordion .portalLink {
+  margin: 0 16px 16px;
+}

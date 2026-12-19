@@ -1,12 +1,15 @@
 "use client"
 
+import Link from "next/link"
+import { portalPages } from "./portals"
+import contentStyles from "./ContentPages.module.css"
 import { useEffect, useState } from "react"
 import { ChevronDown, ChevronRight } from "lucide-react"
 import styles from "./MasterModules.module.css"
 
 type Capability = { id: number; title: string; features: readonly string[] }
 
-export function PaperCapabilities({
+export function CapabilityExplorer({
   modules,
 }: {
   modules: readonly Capability[]
@@ -15,7 +18,9 @@ export function PaperCapabilities({
 
   useEffect(() => {
     function showLinkedModule() {
-      const capability = modules.find(({ id }) => location.hash === `#module-${id}`)
+      const capability = modules.find(
+        ({ id }) => location.hash === `#module-${id}`,
+      )
       if (!capability) return
       setSelected(capability.id)
       requestAnimationFrame(() => {
@@ -71,7 +76,7 @@ export function PaperCapabilities({
               hidden={capability.id !== selected}
             >
               <h3>{capability.title}</h3>
-              <FeatureList features={capability.features} />
+              <CapabilityDetails capability={capability} />
             </article>
           ))}
         </div>
@@ -96,7 +101,7 @@ export function PaperCapabilities({
               </span>
               <ChevronDown size={19} aria-hidden="true" />
             </summary>
-            <FeatureList features={capability.features} />
+            <CapabilityDetails capability={capability} />
           </details>
         ))}
       </div>
@@ -104,12 +109,23 @@ export function PaperCapabilities({
   )
 }
 
-function FeatureList({ features }: { features: readonly string[] }) {
+function CapabilityDetails({ capability }: { capability: Capability }) {
+  const portal = portalPages.find(({ id }) => id === capability.id)
   return (
-    <ul className={styles.features}>
-      {features.map((feature, index) => (
-        <li key={index}>{feature}</li>
-      ))}
-    </ul>
+    <>
+      <ul className={styles.features}>
+        {capability.features.map((feature, index) => (
+          <li key={index}>{feature}</li>
+        ))}
+      </ul>
+      {portal && (
+        <Link
+          className={`${contentStyles.link} ${styles.portalLink}`}
+          href={portal.path}
+        >
+          Explore {portal.name} <span aria-hidden="true">&rarr;</span>
+        </Link>
+      )}
+    </>
   )
 }

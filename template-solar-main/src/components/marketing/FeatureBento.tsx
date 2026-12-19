@@ -203,15 +203,17 @@ export default function FeatureBento() {
           <article
             id={title.toLowerCase()}
             key={title}
-            className={`${styles.card} ${[0, 3, 6, 9].includes(position) ? styles.wide : ""}`}
+            className={styles.card}
             data-tone={position % 3}
           >
             <div className={styles.art}>
               <Illustration index={index} importing={importing} />
             </div>
             <div className={styles.copy}>
-              <Icon className={styles.icon} size={23} aria-hidden="true" />
-              <h3>{title}</h3>
+              <h3>
+                <Icon className={styles.icon} size={20} aria-hidden="true" />
+                {title}
+              </h3>
               <p>{description}</p>
             </div>
           </article>

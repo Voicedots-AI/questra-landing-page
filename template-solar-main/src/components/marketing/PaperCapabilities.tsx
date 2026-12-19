@@ -15,20 +15,20 @@ export function PaperCapabilities({
 
   useEffect(() => {
     function showLinkedModule() {
-      const module = modules.find(({ id }) => location.hash === `#module-${id}`)
-      if (!module) return
-      setSelected(module.id)
+      const capability = modules.find(({ id }) => location.hash === `#module-${id}`)
+      if (!capability) return
+      setSelected(capability.id)
       requestAnimationFrame(() => {
         if (window.matchMedia("(max-width: 760px)").matches) {
           const banner = document.getElementById(
-            `mobile-module-${module.id}`,
+            `mobile-module-${capability.id}`,
           ) as HTMLDetailsElement | null
           if (banner) {
             banner.open = true
             banner.scrollIntoView()
           }
         } else {
-          document.getElementById(`module-${module.id}`)?.scrollIntoView()
+          document.getElementById(`module-${capability.id}`)?.scrollIntoView()
         }
       })
     }
@@ -46,57 +46,57 @@ export function PaperCapabilities({
           role="group"
           aria-label="Choose a capability"
         >
-          {modules.map((module, index) => (
+          {modules.map((capability, index) => (
             <button
-              key={module.id}
+              key={capability.id}
               type="button"
-              aria-pressed={selected === module.id}
-              aria-controls={`module-${module.id}`}
-              onClick={() => setSelected(module.id)}
+              aria-pressed={selected === capability.id}
+              aria-controls={`module-${capability.id}`}
+              onClick={() => setSelected(capability.id)}
             >
               <span className={styles.ordinal}>
                 {String(index + 1).padStart(2, "0")}
               </span>
-              <span>{module.title}</span>
+              <span>{capability.title}</span>
               <ChevronRight size={18} aria-hidden="true" />
             </button>
           ))}
         </div>
         <div className={styles.detailPane}>
-          {modules.map((module) => (
+          {modules.map((capability) => (
             <article
-              key={module.id}
-              id={`module-${module.id}`}
+              key={capability.id}
+              id={`module-${capability.id}`}
               className={styles.module}
-              hidden={module.id !== selected}
+              hidden={capability.id !== selected}
             >
-              <h3>{module.title}</h3>
-              <FeatureList features={module.features} />
+              <h3>{capability.title}</h3>
+              <FeatureList features={capability.features} />
             </article>
           ))}
         </div>
       </div>
       <div className={styles.accordion}>
-        {modules.map((module, index) => (
+        {modules.map((capability, index) => (
           <details
             className={styles.module}
-            key={module.id}
-            id={`mobile-module-${module.id}`}
+            key={capability.id}
+            id={`mobile-module-${capability.id}`}
           >
             <summary>
               <span className={styles.ordinal}>
                 {String(index + 1).padStart(2, "0")}
               </span>
               <span>
-                <strong>{module.title}</strong>
+                <strong>{capability.title}</strong>
                 <small>
-                  {module.features.length}{" "}
-                  {module.features.length === 1 ? "feature" : "features"}
+                  {capability.features.length}{" "}
+                  {capability.features.length === 1 ? "feature" : "features"}
                 </small>
               </span>
               <ChevronDown size={19} aria-hidden="true" />
             </summary>
-            <FeatureList features={module.features} />
+            <FeatureList features={capability.features} />
           </details>
         ))}
       </div>

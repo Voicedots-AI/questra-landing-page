@@ -5,14 +5,17 @@ import { RiArrowRightUpLine, RiCheckLine, RiMailLine } from "@remixicon/react"
 import { siteConfig } from "@/app/siteConfig"
 import { validateDemoEnquiry } from "@/lib/demo-enquiry"
 import { submitEnquiry } from "@/lib/web3forms"
+import { demoInterests } from "@/lib/demo-interest"
 import { enquiryConfig } from "@/app/enquiry-config"
 import styles from "./Marketing.module.css"
 import { BorderBeam } from "@/registry/magicui/border-beam"
 
 export default function DemoContact({
   standalone = false,
+  initialFocus = "",
 }: {
   standalone?: boolean
+  initialFocus?: string
 }) {
   const [errors, setErrors] = useState<string[]>([])
   const [sending, setSending] = useState(false)
@@ -215,8 +218,11 @@ export default function DemoContact({
               <div className={styles.formRow}>
                 <label>
                   Examination focus <span>(optional)</span>
-                  <select name="examFocus" defaultValue="">
+                  <select name="examFocus" defaultValue={initialFocus}>
                     <option value="">Choose an area</option>
+                    {Object.entries(demoInterests).map(([key, label]) => (
+                      <option key={key} value={label}>{label}</option>
+                    ))}
                     <option>Question bank and AI drafting</option>
                     <option>Mid-term papers</option>
                     <option>End-semester papers</option>

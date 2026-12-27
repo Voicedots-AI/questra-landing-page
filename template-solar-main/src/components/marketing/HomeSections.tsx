@@ -1,3 +1,4 @@
+import DemoLink from "@/components/ui/DemoLink"
 import Link from "next/link"
 import {
   RiArrowRightLine,
@@ -181,10 +182,10 @@ export function Platform() {
             </article>
           ))}
         </div>
-        <Link className={styles.textLink} href="/book-demo">
+        <DemoLink className={styles.textLink}>
           See Questra for your institution{" "}
           <RiArrowRightUpLine size={17} aria-hidden="true" />
-        </Link>
+        </DemoLink>
       </div>
     </section>
   )
@@ -369,9 +370,9 @@ export function Workflow() {
           <RiShieldCheckLine size={17} aria-hidden="true" /> Human review is
           part of the journey, from draft to release.
         </span>
-        <Link href="/book-demo">
+        <DemoLink>
           See it in a demo <RiArrowRightUpLine size={16} aria-hidden="true" />
-        </Link>
+        </DemoLink>
       </div>
     </section>
   )
@@ -510,9 +511,9 @@ export function FAQ() {
           <br />
           We’d love to understand your institution.
         </p>
-        <Link className={styles.textLink} href="/book-demo">
+        <DemoLink className={styles.textLink}>
           Let’s talk <RiArrowRightUpLine size={17} aria-hidden="true" />
-        </Link>
+        </DemoLink>
       </div>
       <div className={styles.faqList}>
         {homeFaqItems.map(([question, answer], i) => (

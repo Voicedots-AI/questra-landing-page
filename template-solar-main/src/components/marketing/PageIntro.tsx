@@ -1,3 +1,4 @@
+import DemoLink from "@/components/ui/DemoLink"
 import Link from "next/link"
 import styles from "./ContentPages.module.css"
 export default function PageIntro({
@@ -15,9 +16,9 @@ export default function PageIntro({
       <h1>{title}</h1>
       <p>{description}</p>
       <div className={styles.actions}>
-        <Link className={styles.button} href="/book-demo">
+        <DemoLink className={styles.button}>
           Request a 30-Minute Live Demo ↗
-        </Link>
+        </DemoLink>
         <Link className={styles.link} href="/how-it-works">
           See how it works →
         </Link>

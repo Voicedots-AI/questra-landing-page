@@ -1,3 +1,4 @@
+import DemoLink from "@/components/ui/DemoLink"
 import Link from "next/link"
 import { ArrowRight, Check, Play } from "lucide-react"
 import DashboardSlideshow from "../marketing/DashboardSlideshow"
@@ -50,12 +51,12 @@ export function Hero() {
             </span>
           </div>
           <div className={styles.heroActions}>
-            <Link className={styles.primaryButton} href="/book-demo">
+            <DemoLink className={styles.primaryButton}>
               <span className={styles.buttonCircle}>
                 <ArrowRight size={17} />
               </span>
               Request a 30-Minute Live Demo
-            </Link>
+            </DemoLink>
             <Link className={styles.secondaryButton} href="/how-it-works">
               <Play size={15} />
               View How Questra Works

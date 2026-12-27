@@ -1,4 +1,6 @@
 "use client"
+
+import DemoLink from "@/components/ui/DemoLink"
 import Link from "next/link"
 import { useCallback, useEffect, useRef, useState } from "react"
 import { ChevronDown, Menu, X } from "lucide-react"
@@ -186,13 +188,13 @@ export function NavBar() {
           </nav>
           <div className={styles.headerActions}>
             <AnimatedThemeToggler className={styles.themeToggle} />
-            <Link
-              href="/book-demo"
+            <DemoLink
+
               onClick={close}
               className={`${styles.primaryButton} ${styles.navCta}`}
             >
               Request Demo
-            </Link>
+            </DemoLink>
           </div>
           <button
             ref={toggle}

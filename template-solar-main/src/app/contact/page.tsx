@@ -1,3 +1,4 @@
+import DemoLink from "@/components/ui/DemoLink"
 import Link from "next/link"
 import ResourceLayout from "@/components/marketing/ResourceLayout"
 import styles from "@/components/marketing/ContentPages.module.css"
@@ -39,9 +40,9 @@ export default function Page() {
               demonstration. Preferred dates are requests; the team will arrange
               a suitable time with you.
             </p>
-            <Link className={styles.link} href="/book-demo">
+            <DemoLink className={styles.link}>
               Send a demo enquiry →
-            </Link>
+            </DemoLink>
           </article>
           <article className={styles.card}>
             <h3>Plan an institutional rollout</h3>

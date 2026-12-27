@@ -1,3 +1,4 @@
+import DemoLink from "@/components/ui/DemoLink"
 import Link from "next/link"
 import styles from "./ContentPages.module.css"
 
@@ -139,9 +140,9 @@ export function ClosingCTA() {
           institution in a focused, 30-minute live demonstration.
         </p>
         <div className={styles.actions}>
-          <Link className={styles.button} href="/book-demo">
+          <DemoLink className={styles.button}>
             Request a 30-Minute Live Demo ↗
-          </Link>
+          </DemoLink>
         </div>
       </div>
     </section>

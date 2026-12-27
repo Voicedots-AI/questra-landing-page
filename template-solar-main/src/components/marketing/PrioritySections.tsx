@@ -1,3 +1,4 @@
+import DemoLink from "@/components/ui/DemoLink"
 import Link from "next/link"
 import type { ReactNode } from "react"
 import { HoverEffect } from "@/components/ui/card-hover-effect"
@@ -252,9 +253,9 @@ export function EvalIQMasterWizard() {
         coordination.
       </p>
       <StickyScroll content={steps} />
-      <Link href="/book-demo" className={styles.sectionLink}>
+      <DemoLink interest="evaliq" className={styles.sectionLink}>
         Request a 30-Minute Live Demo <ArrowRight size={15} />
-      </Link>
+      </DemoLink>
     </section>
   )
 }
@@ -389,10 +390,10 @@ export function PriorityClosing({
         <span className={styles.eyebrow}>REQUEST A 30-MINUTE LIVE DEMO</span>
         <h2>{heading}</h2>
         <p>{description}</p>
-        <Link className={styles.primaryButton} href="/book-demo">
+        <DemoLink className={styles.primaryButton}>
           Request a 30-Minute Live Demo
           <ArrowRight size={17} />
-        </Link>
+        </DemoLink>
       </div>
     </section>
   )

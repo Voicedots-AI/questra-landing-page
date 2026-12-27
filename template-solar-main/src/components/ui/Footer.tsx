@@ -1,3 +1,4 @@
+import DemoLink from "./DemoLink"
 import Link from "next/link"
 import QuestraLogo from "../marketing/QuestraLogo"
 import styles from "../marketing/PhaseZero.module.css"
@@ -81,9 +82,11 @@ export default function Footer() {
           <div className={styles.footerGroup} key={name}>
             <h2>{name}</h2>
             {links.map(([label, href]) => (
-              <Link key={label} href={href}>
+              href === "/book-demo" ? (
+              <DemoLink key={label}>{label}</DemoLink>
+              ) : (<Link key={label} href={href}>
                 {label}
-              </Link>
+              </Link>)
             ))}
           </div>
         ))}

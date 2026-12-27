@@ -1,6 +1,7 @@
 "use client"
 
-import Link from "next/link"
+import DemoLink from "@/components/ui/DemoLink"
+
 import { DiaTextReveal } from "@/registry/magicui/dia-text-reveal"
 import { useState } from "react"
 import {
@@ -276,10 +277,10 @@ export default function DashboardPreview() {
                     <RiLockLine size={28} aria-hidden="true" />
                   </span>
                   <p>{screen.highlights}</p>
-                  <Link className={styles.unlockCta} href="/book-demo">
+                  <DemoLink className={styles.unlockCta}>
                     Book a demo to explore{" "}
                     <RiArrowRightLine size={16} aria-hidden="true" />
-                  </Link>
+                  </DemoLink>
                 </div>
               )}
             </div>

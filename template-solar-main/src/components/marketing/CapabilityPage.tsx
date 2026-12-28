@@ -22,6 +22,11 @@ export default function CapabilityPage({ path }: { path: string }) {
       path={path}
       title={title}
       description={description}
+      illustration={
+        capability
+          ? `/images/platform-illustrations/${path.slice(1)}.webp`
+          : undefined
+      }
     >
       <MasterModules
         path={path}

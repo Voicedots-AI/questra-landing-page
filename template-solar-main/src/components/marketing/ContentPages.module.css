@@ -18,6 +18,42 @@
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
+.heroCopy {
+  min-width: 0;
+}
+.illustratedHero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 40px;
+}
+.hero.illustratedHero h1 {
+  font-size: clamp(40px, 4.5vw, 64px);
+}
+.heroIllustration {
+  margin: 0;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #8b9bb533;
+  border-radius: 16px;
+}
+.heroIllustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+}
+@media (max-width: 950px) {
+  .illustratedHero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 32px;
+  }
+  .heroIllustration {
+    width: min(100%, 680px);
+    justify-self: center;
+  }
+}
 .hero h1 {
   max-width: 960px;
   font-size: clamp(40px, 5.7vw, 76px);

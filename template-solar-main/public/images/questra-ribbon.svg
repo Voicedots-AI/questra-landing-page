@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="ribbon" x1="220" y1="80" x2="1500" y2="940" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#084db5"/>
+      <stop offset="1" stop-color="#19a889"/>
+    </linearGradient>
+    <path id="contour" d="M-160 580C160 920 470 640 880 760S1420 1130 1780 740"/>
+    <path id="topContour" d="M940-160C1100 150 1280 0 1430 180S1640 400 1760 330"/>
+  </defs>
+  <path d="M840-80C1210-10 1410 100 1490 350C1540 510 1600 560 1700 600V-80H840Z" fill="url(#ribbon)" opacity=".38"/>
+  <path d="M-160 450C60 740 340 790 640 740C1050 670 1320 1050 1710 750L1740 900C1270 1160 1050 760 630 800C260 870-10 750-160 620Z" fill="url(#ribbon)" opacity=".2"/>
+  <path d="M-160 520C120 830 360 810 670 760C1070 700 1320 1070 1710 810L1730 865C1320 1120 1050 760 670 810C360 850 80 900-160 610Z" fill="url(#ribbon)" opacity=".13"/>
+  <g stroke="url(#ribbon)" stroke-width="1.4" opacity=".5">
+    <use href="#contour"/>
+    <use href="#contour" transform="translate(0 12)"/>
+    <use href="#contour" transform="translate(0 24)"/>
+    <use href="#contour" transform="translate(0 36)"/>
+    <use href="#contour" transform="translate(0 48)"/>
+    <use href="#contour" transform="translate(0 60)"/>
+    <use href="#topContour"/>
+    <use href="#topContour" transform="translate(0 12)"/>
+    <use href="#topContour" transform="translate(0 24)"/>
+    <use href="#topContour" transform="translate(0 36)"/>
+    <use href="#topContour" transform="translate(0 48)"/>
+    <use href="#topContour" transform="translate(0 60)"/>
+  </g>
+</svg>

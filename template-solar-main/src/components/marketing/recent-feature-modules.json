@@ -1,0 +1,170 @@
+[
+  {
+    "id": 51,
+    "title": "720° Controller of Examinations Command Center",
+    "tagline": "One command center. Complete examination visibility.",
+    "description": "Give the Controller of Examinations a consolidated view of institutional examination readiness, generation, security, evaluation and result publication. Move from macro-level status to the specific exception or record requiring attention.",
+    "features": [
+      "Monitor master data, syllabus, question bank readiness, staff allotment and approval hierarchy.",
+      "Track mid-term and end-semester examination readiness, required papers, generation and approvals.",
+      "Review secure paper release, distribution and relevant examination security status.",
+      "Track uploaded, allotted, evaluated and pending answer scripts and result publication readiness.",
+      "Drill down by batch year, degree, department, semester, section and subject where applicable.",
+      "View exceptions, pending actions, status summaries and authorized detailed reports."
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Question Paper Generation Status Intelligence",
+    "tagline": "Know what is generated, what is pending and what needs approval.",
+    "description": "Track the full question paper preparation lifecycle across individually configured mid-term examinations and the end-semester examination, from required papers through generation, review, approval and secure release.",
+    "features": [
+      "Separate views for each configured mid-term examination (such as Mid-Term I to IV) and end-semester exams.",
+      "Required, generated, to-be-generated and pending question paper totals.",
+      "Draft, review, approved, revision-required and release-readiness status.",
+      "Batch year, degree, department, semester, section and core/elective subject-wise drill-down.",
+      "Bulk generation progress percentages, permitted subject-level paper preview and approval alerts.",
+      "Examination-wise consolidated preparation reports and pending-status details."
+    ]
+  },
+  {
+    "id": 53,
+    "title": "EvalIQ – 720° Evaluation Command Center",
+    "tagline": "Every answer script. Every evaluation milestone.",
+    "description": "Connect answer script upload, verification, allocation and completion with a comprehensive evaluation command center. Monitor progress collectively at the institutional level and individually down to an authorized script record.",
+    "features": [
+      "Total expected, uploaded, verified, allotted, unallotted, completed and pending answer scripts.",
+      "Examination-wise completion percentage and workflow status for mid-term and end-semester exams.",
+      "Batch year, degree, department, semester and section-wise cumulative views.",
+      "Core and elective subject-wise script progress and student registration number-wise status.",
+      "Date and session-wise completion charts, evaluator workload and target achievement.",
+      "Consolidated evaluation reports and authorized drill-down to individual answer scripts."
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Mid-Term & End-Semester Evaluation Intelligence",
+    "tagline": "Unified oversight across every examination cycle.",
+    "description": "Monitor each configured mid-term and end-semester examination independently or compare their evaluation progress in a cumulative view. Follow the journey from expected answer scripts through verified upload and completed evaluation.",
+    "features": [
+      "Individual exam selection and comparisons across mid-term and end-semester examinations.",
+      "Batch year and degree-wise progress with department and semester completion matrices.",
+      "Core and elective subject totals; expected, uploaded and validated script counts.",
+      "Allotted, completed, pending, unallotted and returned script status.",
+      "Section-wise and student-wise evaluation status with subject-specific target-versus-completion reports.",
+      "Detailed evaluation records with authorized export options."
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Date, Session & Evaluator Performance Intelligence",
+    "tagline": "Measure progress against every evaluation session.",
+    "description": "Manage evaluation operations with date-wise, session-wise and evaluator-wise progress intelligence. Compare scheduled workloads with actual completion and make informed decisions about faculty capacity.",
+    "features": [
+      "Monitor morning, afternoon and other configured evaluation sessions by date.",
+      "Track scheduled, allotted, completed and pending script totals against daily and session targets.",
+      "Compare individual internal and external evaluator workload, completion and productivity.",
+      "Review subject-wise and department-wise workloads and evaluator availability.",
+      "Identify delayed sessions and below-target completion with contextual alerts.",
+      "Access individual evaluator activity and cumulative date/session/evaluator reports."
+    ]
+  },
+  {
+    "id": 56,
+    "title": "Pending Scripts, Reallocation & Completion Forecast",
+    "tagline": "Identify bottlenecks before they affect examination timelines.",
+    "description": "Bring unallotted and incomplete scripts into a focused exception workspace. Compare remaining workload with evaluator capacity, support authorized reassignment and estimate likely completion using observed evaluation throughput.",
+    "features": [
+      "View pending and unallotted queues by department, semester, subject, evaluator, date and session.",
+      "Compare pending workload, remaining evaluator capacity and evaluation deadlines.",
+      "Support authorized individual and bulk script reassignment with reasons and history.",
+      "Track target-versus-actual progress and estimated shortfalls against completion dates.",
+      "Use projected completion estimates and contextual overdue alerts to prioritize interventions.",
+      "Export pending-script, reallocation, exception and completion forecast reports where authorized."
+    ]
+  },
+  {
+    "id": 57,
+    "title": "360° Mid-Term & End-Semester Result Intelligence",
+    "tagline": "Transform examination results into actionable academic insights.",
+    "description": "Analyse the marks awarded in individual mid-term and end-semester examinations, compare performance over time and connect institutional summaries to individual student scorecards. Present current-semester and cumulative all-semester views using configured result rules.",
+    "features": [
+      "Separate mid-term, end-semester and consolidated result dashboards.",
+      "Batch year, degree, department, semester, section, subject and individual student-level views.",
+      "Appeared, absent, passed, failed and pass-percentage indicators using defined criteria.",
+      "Core/elective subject comparisons, marks distributions, averages, highs and lows.",
+      "Exam-to-exam and semester-to-semester comparisons, current and historical performance trends.",
+      "Individual performance scorecards, authorized detailed reports and export options."
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Question-Wise Marks & Assessment Intelligence",
+    "tagline": "Go beyond total marks. Understand every question.",
+    "description": "Analyse awarded marks against maximum marks for each question and sub-question. Reveal which topics, difficulty levels and question types students handle well, and where learning or assessment design may need attention.",
+    "features": [
+      "Question- and sub-question-wise awarded versus maximum marks.",
+      "Performance by subject, unit, topic, difficulty level and examination.",
+      "Section and student-wise question-level performance and comparison.",
+      "Distribution of full, partial and zero marks; frequently unanswered questions.",
+      "Question-level achievement versus configured thresholds and identification of learning gaps.",
+      "Consolidated question-performance reports to support future assessment decisions."
+    ]
+  },
+  {
+    "id": 59,
+    "title": "CO & Bloom’s Attainment Intelligence",
+    "tagline": "Connect assessment evidence with learning outcomes.",
+    "description": "Translate question-level marks into Course Outcome (CO) and Bloom’s Taxonomy attainment insights. Compare actual attainment with configured targets and surface cognitive-learning gaps at student, subject, department and institution levels.",
+    "features": [
+      "CO mapping and Bloom’s level mapping against evaluated questions and awarded marks.",
+      "Remember, Understand, Apply, Analyse, Evaluate and Create level achievement.",
+      "Configured CO attainment target versus actual attainment for each relevant subject.",
+      "Question-wise, subject-wise and individual student outcome reports.",
+      "Batch year, degree, department, semester and section-wise cumulative attainment comparisons.",
+      "Semester-to-semester outcome trends, underachieved outcomes and evidence for OBE/accreditation reporting."
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Management – Institutional Academic Intelligence",
+    "tagline": "Macro-level insights. Individual-level clarity.",
+    "description": "Provide management with an executive view of institutional achievement, evaluation progress, outcome attainment and areas requiring academic intervention. Navigate from a university or institution-wide view to the individual student where permission allows.",
+    "features": [
+      "Executive scorecards for institution, batch year, degree, department, semester and section.",
+      "Current and historical mid-term/end-semester results with all-semester cumulative comparison.",
+      "Pass, fail, arrear and absence status; high and low-performing subjects and cohorts.",
+      "Course Outcome and Bloom’s attainment summaries and performance trends.",
+      "Academic risk indicators, intervention priorities, evaluation and result-publication status.",
+      "Role-appropriate cumulative and individual report drill-down and downloadable management reports."
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Semester-to-Semester Student Promotion Intelligence",
+    "tagline": "Track every student from one semester to the next.",
+    "description": "Monitor eligibility, promotion approvals and next-semester transitions using institution-configured academic rules. Provide cumulative dashboards for management and authorized student-wise records for academic administration.",
+    "features": [
+      "Current-to-next-semester transition view and complete promotion status dashboard.",
+      "Batch year, degree, department, semester and section-wise cumulative views.",
+      "Eligible, promoted, pending, not promoted and held-back student status with recorded reasons.",
+      "Verification of approved results, outstanding arrears and other configured eligibility criteria.",
+      "Authorized bulk/individual promotion, approval history and next-semester allocation tracking.",
+      "Individual student promotion records and consolidated status reports."
+    ]
+  },
+  {
+    "id": 62,
+    "title": "Student Lifecycle, Progression & Pass-Out Intelligence",
+    "tagline": "From enrolment to pass-out. One continuous academic journey.",
+    "description": "View the student’s complete academic progression from entry through every semester to programme completion. Connect academic results, promotion history, arrear status and final clearance to cohort-level progression intelligence.",
+    "features": [
+      "Individual student academic history, semester results and promotion records from entry to final semester.",
+      "Current-semester and cumulative all-semester performance, outstanding arrears and progression exceptions.",
+      "Batch year, degree, department, semester and section-wise progression status.",
+      "Final-semester transition monitoring, completion eligibility and pending clearance.",
+      "Graduated, not yet completed and pending pass-out status based on institution-approved records.",
+      "Batch-wise completion trends and authorized student-wise or consolidated lifecycle reports."
+    ]
+  }
+]

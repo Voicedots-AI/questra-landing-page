@@ -1,6 +1,7 @@
 import { GeistSans } from "geist/font/sans"
 import type { Metadata } from "next"
 import "./globals.css"
+import "@/components/marketing/BrandRibbon.css"
 
 import Footer from "@/components/ui/Footer"
 import { NavBar } from "@/components/ui/Navbar"
@@ -69,7 +70,7 @@ export default function RootLayout({
         />
       </head>
       <body
-        className={`${GeistSans.className} min-h-screen antialiased selection:bg-blue-100 selection:text-blue-900`}
+        className={`${GeistSans.className} questra-ribbon min-h-screen antialiased selection:bg-blue-100 selection:text-blue-900`}
       >
         <NavBar />
         {children}

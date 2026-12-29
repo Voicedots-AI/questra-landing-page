@@ -131,13 +131,14 @@ export function FeatureIndex() {
   return (
     <section id="platform" className={styles.section}>
       <span className={styles.eyebrow}>
-        02 · QUESTRA SIGNATURE INNOVATIONS
+        02 · CONNECTED EXAMINATION INTELLIGENCE
       </span>
-      <h2>10 Signature Product Innovations</h2>
+      <h2>One Connected Examination & Academic Ecosystem</h2>
       <p className={styles.intro}>
-        50 feature modules, 10 signature innovations and 7 role-based portals. From question intelligence and secure
-        paper generation to digital scripts, faculty-guided evaluation and
-        academic insight.
+        Explore 12 connected capability areas, from question intelligence and
+        secure paper generation to faculty-guided evaluation, result
+        intelligence and student progression. Expand each detailed card to
+        explore its capabilities.
       </p>
       <FeatureBento />
     </section>
@@ -364,8 +365,8 @@ export function QuestraAdvantage() {
         <p className={styles.intro}>
           Conventional examination systems can separate question paper creation,
           answer sheet evaluation, result processing and academic analytics into
-          disconnected workflows. Questra unites these activities
-          within one intelligent academic ecosystem.
+          disconnected workflows. Questra unites these activities within one
+          intelligent academic ecosystem.
         </p>
         <div className={styles.advantageCards}>
           <Features cards={advantages} path="/" />

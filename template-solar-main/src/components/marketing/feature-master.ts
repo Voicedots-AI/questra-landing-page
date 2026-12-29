@@ -1,6 +1,8 @@
 import modules from "./feature-master.json"
 
-export const featureModules = modules
+import recentModules from "./recent-feature-modules.json"
+
+export const featureModules = [...modules, ...recentModules]
 export const capabilityPages = [
   {
     path: "/autonomous-question-papers",
@@ -20,22 +22,34 @@ export const capabilityPages = [
     path: "/evaliq",
     name: "EvalIQ",
     description:
-      "Connect examination configuration, ScriptIQ answer script management, evaluator allocation, session scheduling, on-screen evaluation, AI assistance, ModerationIQ and revaluation in one faculty-governed workflow.",
-    ids: modules.filter((m) => m.id >= 22 && m.id <= 33).map((m) => m.id),
+      "Connect examination configuration, ScriptIQ answer script management, evaluator allocation, session scheduling, on-screen evaluation, AI assistance, ModerationIQ and revaluation. Monitor examination cycles, evaluator productivity, pending scripts, reallocation and estimated completion in one faculty-governed workflow.",
+    ids: featureModules.filter((m) => (m.id >= 22 && m.id <= 34) || (m.id >= 53 && m.id <= 56)).map((m) => m.id),
   },
   {
     path: "/academic-intelligence",
     name: "Academic Intelligence",
     description:
-      "AcademicIQ connects evaluator productivity, student performance, OutcomeIQ attainment, BloomIQ learning analysis, question effectiveness, result processing and institutional examination analytics.",
-    ids: modules.filter((m) => m.id >= 34 && m.id <= 40).map((m) => m.id),
+      "AcademicIQ connects evaluator productivity, student performance, OutcomeIQ attainment, BloomIQ learning analysis, question effectiveness, result processing and institutional examination analytics, question-wise results, cumulative comparisons and management scorecards.",
+    ids: featureModules.filter((m) => (m.id >= 34 && m.id <= 40) || (m.id >= 57 && m.id <= 60)).map((m) => m.id),
+  },
+  {
+    path: "/examination-intelligence",
+    name: "Examination Intelligence",
+    description: "Connect COE oversight with examination readiness, required and generated papers, approvals, secure release, evaluation progress and result-publication readiness.",
+    ids: [51, 52],
+  },
+  {
+    path: "/student-progression",
+    name: "Student Progression Intelligence",
+    description: "Follow semester eligibility, promotion approvals, arrears and academic history from enrolment to final clearance and programme completion, under institutional control.",
+    ids: [61, 62],
   },
   {
     path: "/portals-integrations",
     name: "Portals & Integrations",
     description:
       "Seven role-based portals connect institutional teams and students, supported by reporting, intelligent notifications, enterprise integrations, data security and governance.",
-    ids: modules.filter((m) => m.id >= 41).map((m) => m.id),
+    ids: modules.filter((m) => m.id >= 41 && m.id <= 50).map((m) => m.id),
   },
 ] as const
 

@@ -12,61 +12,14 @@ import {
   Fingerprint,
   Upload,
   Users,
+  Target,
+  GraduationCap,
+  CheckCircle2,
+  LayoutDashboard,
 } from "lucide-react"
+import Link from "next/link"
+import { cards, capabilitySlug, cardDestinations } from "./bento-content"
 import styles from "./FeatureBento.module.css"
-
-const cards = [
-  [
-    2,
-    "QuestionIQ",
-    "Autonomous AI Question Intelligence. Create, import, refine and review manual and AI-generated questions with syllabus context, academic mapping and quality checks.",
-  ],
-  [
-    1,
-    "SyllabusIQ",
-    "Curriculum & Syllabus Coverage Intelligence. Structure syllabus versions, units and topics; identify coverage gaps and question-bank readiness.",
-  ],
-  [
-    9,
-    "BloomIQ",
-    "Cognitive Learning & Bloom’s Intelligence. Classify questions and analyze evaluated answers across all six Bloom’s levels to identify cognitive learning gaps.",
-  ],
-  [
-    1,
-    "OutcomeIQ",
-    "Outcome-Based Education Intelligence. Connect question-wise marks to CO/PO attainment and report outcomes by student, subject or department.",
-  ],
-  [
-    4,
-    "PaperIQ",
-    "Autonomous Bulk Question Paper Generation. Generate papers across subjects using approved questions and blueprints, with alternative sets, marking schemes and academic validation.",
-  ],
-  [
-    10,
-    "SecureIQ",
-    "Confidential Examination Security Intelligence. Connect confidential paper preparation, encrypted storage, role-based permissions, audit history and controlled approval and release.",
-  ],
-  [
-    2,
-    "ScriptIQ",
-    "Digital Answer Script Management. Upload scanned scripts in bulk, identify them by QR or barcode, and flag missing, duplicate or unreadable pages.",
-  ],
-  [
-    11,
-    "EvalIQ",
-    "On-Screen & AI Answer Sheet Evaluations. Recognize handwriting, equations and question structure, with multilingual recognition where supported. Review scripts beside approved rubrics, annotate answers, enter marks and submit evaluations for moderation. AI suggests rubric-based marks and partial credit against approved model answers; faculty verify uncertain extracts and verify or override each suggestion.",
-  ],
-  [
-    5,
-    "ModerationIQ",
-    "Evaluation Quality & Marks Moderation. Flag valuation differences, overlooked answers and low-confidence suggestions for faculty review. Configure single, double or triple valuation with independent examiners, escalation thresholds and COE authorization.",
-  ],
-  [
-    0,
-    "AcademicIQ",
-    "360° Student & Institutional Academic Intelligence. Consolidate verified marks, apply institutional grading rules and control when approved results are published. Build student competency profiles from verified results, highlighting topic strengths, gaps and progress. Use observed difficulty and response patterns to identify questions and blueprints for faculty review. Use approved results to recommend targeted practice and track faculty or mentor interventions.",
-  ],
-] as const
 
 const icons = [
   Building2,
@@ -81,18 +34,43 @@ const icons = [
   ChartNoAxesCombined,
   Fingerprint,
   Users,
+  Target,
+  GraduationCap,
+  CheckCircle2,
+  LayoutDashboard,
 ]
 function Illustration({
   index,
   importing,
+  title,
 }: {
   index: number
   importing: boolean
+  title: string
 }) {
   const Icon = icons[index]
   return (
     <div className={styles.scene} aria-hidden="true">
-      {index === 0 ? (
+      {title === "OutcomeIQ" ? (
+        <div className={styles.outcomeScene}>
+          <Target size={60} strokeWidth={1.4} />
+          <div>{["CO 1", "CO 2", "CO 3"].map((label, i) => <span key={label}><small>{label}</small><i style={{width: `${85 - i * 17}%`}} /></span>)}</div>
+        </div>
+      ) : title === "Examination Intelligence" ? (
+        <div className={styles.commandScene}>
+          <LayoutDashboard size={25} />
+          <div>{["Papers", "Evaluation", "Results"].map(label => <span key={label}><CheckCircle2 size={20}/><small>{label}</small><i/><i/></span>)}</div>
+        </div>
+      ) : title === "Student Progression Intelligence" ? (
+        <div className={styles.progressionScene}>
+          {[BookOpen, CheckCircle2, GraduationCap].map((Node,i) => <span key={i}><Node size={27}/><small>{["Enrol", "Progress", "Complete"][i]}</small></span>)}
+        </div>
+      ) : title === "AcademicIQ" ? (
+        <div className={styles.analyticsScene}>
+          <div className={styles.analyticsRing}><ChartNoAxesCombined size={28}/></div>
+          <div>{["Results", "Attainment", "Learning gaps"].map((label,i) => <span key={label}><small>{label}</small><i style={{width:`${90-i*20}%`}}/></span>)}</div>
+        </div>
+      ) : index === 0 ? (
         <div className={styles.tree}>
           <span>
             <Building2 size={25} />
@@ -201,20 +179,29 @@ export default function FeatureBento() {
         const Icon = importing ? Upload : icons[index]
         return (
           <article
-            id={title.toLowerCase()}
+            id={capabilitySlug(title)}
             key={title}
             className={styles.card}
             data-tone={position % 3}
           >
             <div className={styles.art}>
-              <Illustration index={index} importing={importing} />
+              <Illustration index={index} importing={importing} title={title} />
             </div>
             <div className={styles.copy}>
               <h3>
                 <Icon className={styles.icon} size={20} aria-hidden="true" />
-                {title}
+                <Link href={cardDestinations[title]}>
+                  {title}
+                </Link>
               </h3>
               <p>{description}</p>
+              <Link
+                className={styles.cta}
+                href={cardDestinations[title]}
+                aria-label={`Explore ${title} capabilities`}
+              >
+                Explore capabilities <span aria-hidden="true">→</span>
+              </Link>
             </div>
           </article>
         )

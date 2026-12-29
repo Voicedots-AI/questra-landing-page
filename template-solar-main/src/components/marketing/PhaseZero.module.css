@@ -1072,3 +1072,49 @@
 
 /* Keep the five capability groups within the existing glossy header. */
 .nav button { max-width: 155px; justify-content: center; line-height: 1.25; text-align: center; }
+
+/* Keep the full desktop introduction and both calls to action above the fold. */
+@media (min-width: 901px) {
+  .hero {
+    padding: clamp(120px, 16vh, 150px) 0 28px;
+  }
+  .heroInner {
+    gap: clamp(28px, 3vw, 52px);
+    align-items: center;
+  }
+  .hero .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+  }
+  .hero h1 {
+    font-size: clamp(38px, 3.3vw, 52px);
+    margin: 16px 0;
+    line-height: 1.08;
+  }
+  .heroSubhead {
+    font-size: 20px;
+    line-height: 1.35;
+    margin-bottom: 12px;
+    max-width: 100%;
+  }
+  .heroDescription {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 0;
+  }
+  .heroChecks {
+    margin-top: 16px;
+    gap: 8px 14px;
+    font-size: 14px;
+  }
+  .heroActions {
+    margin-top: 18px;
+    gap: 10px 16px;
+  }
+  .heroActions a {
+    font-size: 14px;
+  }
+  .heroVisual .slideViewport {
+    max-height: calc(100svh - 210px);
+  }
+}

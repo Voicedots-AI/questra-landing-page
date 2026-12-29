@@ -7,7 +7,7 @@ import { useEffect, useState } from "react"
 import { ChevronDown, ChevronRight } from "lucide-react"
 import styles from "./MasterModules.module.css"
 
-type Capability = { id: number; title: string; features: readonly string[] }
+type Capability = { id: number; title: string; description?: string; features: readonly string[] }
 
 export function CapabilityExplorer({
   modules,
@@ -113,6 +113,7 @@ function CapabilityDetails({ capability }: { capability: Capability }) {
   const portal = portalPages.find(({ id }) => id === capability.id)
   return (
     <>
+      {capability.description && <p className={contentStyles.intro}>{capability.description}</p>}
       <ul className={styles.features}>
         {capability.features.map((feature, index) => (
           <li key={index}>{feature}</li>

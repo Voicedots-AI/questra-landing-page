@@ -5,6 +5,7 @@
   margin: 42px 0 28px;
 }
 .card {
+  position: relative;
   grid-column: span 3;
   scroll-margin-top: 150px;
   --ink: var(--theme-accent, #084db5);
@@ -29,6 +30,10 @@
 }
 .card:nth-child(9) {
   grid-column: span 5;
+}
+.card:nth-child(10),
+.card:nth-child(11) {
+  grid-column: span 6;
 }
 .card:last-child {
   grid-column: 1 / -1;
@@ -98,6 +103,16 @@
   color: inherit;
   text-decoration: none;
 }
+.card h3 a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+.card .cta {
+  position: relative;
+  z-index: 2;
+}
 .card p {
   font-size: 16px;
   line-height: 1.85;
@@ -105,6 +120,7 @@
   margin: 0;
 }
 .cta {
+  padding-top: 20px;
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -114,6 +130,43 @@
   font-weight: 600;
   width: fit-content;
   min-height: 32px;
+}
+.details {
+  margin-top: 20px;
+  border-top: 1px solid var(--theme-border, #e1e8f0);
+  padding-top: 14px;
+}
+.details summary {
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 6px 0;
+}
+.details summary:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+.capabilities section + section {
+  margin-top: 22px;
+}
+.capabilities h4 {
+  font-size: 17px;
+  line-height: 1.45;
+  margin: 18px 0 10px;
+}
+.capabilities p,
+.capabilities li {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--theme-muted, #64748b);
+}
+.capabilities ul {
+  padding-left: 20px;
+  margin: 12px 0 0;
+}
+.capabilities li + li {
+  margin-top: 8px;
 }
 .cta svg {
   transition: transform 0.3s;
@@ -448,3 +501,26 @@
     transform: none;
   }
 }
+
+.outcomeScene, .analyticsScene {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  width: min(90%, 330px);
+}
+.outcomeScene > div, .analyticsScene > div:last-child { flex: 1; }
+.outcomeScene span, .analyticsScene span { display: block; margin: 12px 0; }
+.outcomeScene small, .analyticsScene small { display: block; font-size: 12px; margin-bottom: 7px; }
+.outcomeScene i, .analyticsScene i { display: block; height: 7px; background: currentColor; border-radius: 10px; opacity: .55; }
+.commandScene { width: min(92%, 300px); padding: 16px; background: var(--paper); border: 1px solid currentColor; border-radius: 12px; }
+.commandScene > div { display: grid; grid-template-columns: repeat(3,1fr); gap: 10px; margin-top: 12px; }
+.commandScene span { background: var(--wash); border-radius: 6px; padding: 10px 6px; text-align: center; }
+.commandScene small { display: block; font-size: 11px; margin: 7px 0; }
+.commandScene i { display: block; height: 3px; background: currentColor; opacity: .2; margin: 6px 0; }
+.progressionScene { display: flex; gap: 22px; align-items: center; padding: 15px; }
+.progressionScene span { position: relative; display: grid; justify-items: center; gap: 10px; background: var(--paper); padding: 14px 9px; border: 1px solid currentColor; border-radius: 14px; }
+.progressionScene span:nth-child(2) { transform: translateY(-12px); }
+.progressionScene span:nth-child(3) { transform: translateY(-24px); }
+.progressionScene span:not(:last-child)::after { content: '→'; position: absolute; right: -20px; top: 25px; }
+.progressionScene small { font-size: 11px; }
+.analyticsRing { width: 90px; height: 90px; flex: none; border: 12px solid var(--wash); border-right-color: currentColor; border-top-color: currentColor; border-radius: 50%; display: grid; place-items: center; }

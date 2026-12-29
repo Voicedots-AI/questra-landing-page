@@ -24,7 +24,7 @@ export default function CapabilityPage({ path }: { path: string }) {
       description={description}
       illustration={
         capability
-          ? `/images/platform-illustrations/${path.slice(1)}.webp`
+          ? `/images/platform-illustrations/${path.slice(1)}.${["/examination-intelligence", "/student-progression"].includes(path) ? "png" : "webp"}`
           : undefined
       }
     >

@@ -1,0 +1,77 @@
+/* Blue/teal ribbons inspired by the approved background sample. */
+.questra-ribbon {
+  --ribbon-opacity: 0.6;
+  overflow-x: clip;
+}
+
+.dark .questra-ribbon {
+  --ribbon-opacity: 0.35;
+}
+
+.questra-ribbon main > :is(section, header):not(#home):not(#workflow):not(#validation) {
+  position: relative;
+  isolation: isolate;
+}
+
+.questra-ribbon main > :is(section, header):not(#home):not(#workflow):not(#validation)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  left: 50%;
+  right: auto;
+  width: 100vw;
+  translate: -50% 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url("/images/questra-ribbon.svg") center top / max(100vw, 1200px) auto no-repeat;
+  mask-image: linear-gradient(transparent, #000 12%, #000 85%, transparent);
+  opacity: var(--ribbon-opacity);
+}
+
+.questra-ribbon main > :is(section, header):nth-of-type(even):not(#home):not(#workflow):not(#validation)::before {
+  transform: scaleX(-1);
+}
+
+/* Replace the old solid C-shaped hero decoration with the same ribbon motif. */
+.questra-ribbon #home > [aria-hidden="true"] {
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  background: url("/images/questra-ribbon.svg") center / cover no-repeat;
+  opacity: 0.8;
+  mask-image: linear-gradient(#000 45%, transparent 95%);
+}
+
+.questra-ribbon #home::before {
+  content: none;
+}
+
+/* Continue the pattern behind the lower innovation cards without stretching it. */
+.questra-ribbon main > #platform:not(#home):not(#workflow):not(#validation)::before {
+  background-image: url("/images/questra-ribbon.svg"), url("/images/questra-ribbon-lower.svg");
+  background-position: center top, center calc(100% - 180px);
+  background-size: max(100vw, 1200px) auto, max(100vw, 1200px) auto;
+  background-repeat: no-repeat;
+  mask-image: linear-gradient(transparent, #000 80px, #000 calc(100% - 30px), transparent);
+}
+
+@media (max-width: 600px) {
+  .questra-ribbon {
+    --ribbon-opacity: 0.35;
+  }
+
+  .questra-ribbon main > :is(section, header):not(#home):not(#workflow):not(#validation)::before {
+    background-size: 850px auto;
+  }
+
+  .questra-ribbon main > #platform:not(#home):not(#workflow):not(#validation)::before {
+    background-size: 850px auto, 850px auto;
+  }
+}
+
+@media print {
+  .questra-ribbon main > :is(section, header):not(#home):not(#workflow):not(#validation)::before {
+    display: none;
+  }
+}

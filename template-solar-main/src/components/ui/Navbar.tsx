@@ -34,6 +34,8 @@ export const navGroups = [
         "/academic-intelligence",
         "Learning outcomes, attainment and institutional insights.",
       ],
+      ["Examination Intelligence", "/examination-intelligence", "Institution-wide examination readiness and paper status."],
+      ["Student Progression", "/student-progression", "Semester promotion and the journey to programme completion."],
       [
         "Portals & Integrations",
         "/portals-integrations",

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" fill="none">
+  <defs>
+    <linearGradient id="flow" x1="0" y1="0" x2="1600" y2="500" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#084db5"/><stop offset="1" stop-color="#19a889"/>
+    </linearGradient>
+    <path id="line" d="M-160 100C220 440 500 80 920 240S1420 480 1760 120"/>
+  </defs>
+  <path d="M-160 60C220 400 500 40 920 200S1420 440 1760 80V175C1420 535 1340 455 920 295S220 495-160 155Z" fill="url(#flow)" opacity=".17"/>
+  <g stroke="url(#flow)" stroke-width="1.4" opacity=".45">
+    <use href="#line"/><use href="#line" transform="translate(0 12)"/>
+    <use href="#line" transform="translate(0 24)"/><use href="#line" transform="translate(0 36)"/>
+    <use href="#line" transform="translate(0 48)"/><use href="#line" transform="translate(0 60)"/>
+  </g>
+</svg>

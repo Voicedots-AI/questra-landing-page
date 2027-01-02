@@ -48,6 +48,7 @@ const groups = [
       ["Product Screens", "/product-screens"],
       ["FAQs", "/faq"],
       ["About Questra", "/about"],
+      ["Careers", "/careers"],
       ["Contact", "/contact"],
       ["Request Demo", "/book-demo"],
     ],

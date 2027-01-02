@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next"
 import { siteConfig } from "./siteConfig"
+import { careersJobs } from "@/components/careers/jobs"
 import {
   capabilityPages,
   portalPages,
@@ -28,6 +29,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         "/security-governance",
         "/solutions",
         "/book-demo",
+        "/careers",
+        ...careersJobs.map((job) => `/careers/${job.slug}`),
       ]),
     ).map((path) => ({
       url: `${siteConfig.url}${path}`,
